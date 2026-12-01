@@ -858,7 +858,9 @@ const PROJECTS = {
     slabNftCa: "0x8565507566c6a79b57e4eaa70b8232a64003d352".toLowerCase(),
     // Gacha tills. The Alley is the live machine till. The Claw is the crane
     // pool at thecardwall.com/crane. Pull revenue is read in lib/gacha.cjs.
-    alleyCa: "0x668676e967e9c3820ee36ef9aadc115165ea5676".toLowerCase(),
+    // Live till as of 2026-11-16. The retired till
+    // 0x668676e967e9c3820ee36ef9aadc115165ea5676 is still scanned for history.
+    alleyCa: "0x75f16355482a9449160be32cafea19905d6c42a".toLowerCase(),
     clawCa: "0xc004e705ac4dd59c7f43f13934032105e4876b33".toLowerCase(),
     openseaSlug: "thecardwall-nft",
     maxSupply: 4444,
