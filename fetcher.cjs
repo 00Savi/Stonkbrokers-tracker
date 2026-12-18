@@ -560,7 +560,7 @@ const dates = require("./lib/dates.cjs");
 const { fetchNight } = require("./lib/night.cjs");
 const priceDays = require("./lib/priceDays.cjs");
 const { foldOnboarding, emptySummary, keepOnboardingHistory } = require("./lib/onboarding.cjs");
-const { fetchGachaRevenue } = require("./lib/gacha.cjs");
+const { fetchGachaRevenue, warmGachaLogs } = require("./lib/gacha.cjs");
 const { fetchCardwallRain } = require("./lib/cardwallRain.cjs");
 const { walkAmmFlow, mergeAmmFlow } = require("./lib/ammFlow.cjs");
 const {
@@ -4714,6 +4714,16 @@ async function run() {
   }
   console.log(`\r  block-time anchors: ${blockTime.anchors.length} covering to block ${chainHead}`.padEnd(70));
 
+  // Card Wall's gacha read happens after the other books, which is past the
+  // 30 minute deadline. A scan that starts that late throws before the new
+  // till is touched, and the hour republishes the old pulls. Warm the log
+  // cache now, while the clock still has room.
+  try {
+    await warmGachaLogs({ rpc, blockTime, deadline: runStarted + 16 * 60 * 1000 });
+  } catch (e) {
+    console.warn(`[warn] gacha log warm: ${e.message}`);
+  }
+
   // The index has to be reachable and current before we overwrite data.json.
   // Checking here means an outage fails the run in the first second with a
   // clear message, rather than part-way through after several projects have
@@ -4751,6 +4761,39 @@ async function run() {
     ...Object.entries(PROJECTS).filter(([, conf]) => conf.kind !== "factions"),
     ...Object.entries(NIGHTSHADES_FACTIONS),
   ];
+
+  function preferPublishedGacha(next, prev) {
+    if (!next) return prev || null;
+    const { partial, ...published } = next;
+    if (!prev) return published;
+    if (partial && (published.pulls || 0) < (prev.pulls || 0)) {
+      console.warn(`  gacha scan paused at ${published.pulls} pulls; keeping the published ${prev.pulls}`);
+      return prev;
+    }
+    const prevAwarded = prev.edge?.awarded || 0;
+    const nextAwarded = published.edge?.awarded || 0;
+    if (nextAwarded + 25 >= prevAwarded) return published;
+    const valueByDay = new Map((prev.historyDates || []).map((d, i) => [d, prev.historyValue?.[i] || 0]));
+    const prevMachines = new Map((prev.machines || []).map((m) => [m.id, m]));
+    console.warn(
+      `  gacha cards still catching up (${nextAwarded} awarded vs ${prevAwarded}); keeping the published drop strip`,
+    );
+    return {
+      ...published,
+      drops: prev.drops,
+      edge: prev.edge,
+      historyValue: (published.historyDates || []).map((d, i) => {
+        const mined = published.historyValue?.[i] || 0;
+        return mined > 0 ? mined : (valueByDay.get(d) || 0);
+      }),
+      machines: (published.machines || []).map((m) => {
+        const old = prevMachines.get(m.id);
+        if (!old || m.valueOut > 0 || !(old.valueOut > 0)) return m;
+        const paidIn = Number(m.paidIn) || 0;
+        return { ...m, valueOut: old.valueOut, spread: Math.round((paidIn - old.valueOut) * 100) / 100 };
+      }),
+    };
+  }
 
   async function loadCardwallGacha(prev) {
     const wallByDay = {};
@@ -5257,7 +5300,7 @@ async function run() {
       if (projectKey === "cardwall") {
         gacha = prevProjData.gacha || null;
         try {
-          gacha = await loadCardwallGacha(prevProjData);
+          gacha = preferPublishedGacha(await loadCardwallGacha(prevProjData), prevProjData.gacha);
           console.log(
             `  gacha: ${gacha.pulls} pulls, $${gacha.usd.toFixed(0)} ` +
               `(alley $${gacha.alley.usd.toFixed(0)}, claw $${gacha.claw.usd.toFixed(0)})`,
@@ -5359,7 +5402,7 @@ async function run() {
         }
         if (projectKey === "cardwall" && finalJson.projects.cardwall) {
           try {
-            const gacha = await loadCardwallGacha(prevProjData);
+            const gacha = preferPublishedGacha(await loadCardwallGacha(prevProjData), prevProjData.gacha);
             finalJson.projects.cardwall = { ...finalJson.projects.cardwall, gacha };
             console.log(
               `  gacha: ${gacha.pulls} pulls, $${gacha.usd.toFixed(0)} ` +

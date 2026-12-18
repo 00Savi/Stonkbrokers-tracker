@@ -120895,33 +120895,33 @@
         ]
       },
       "gacha": {
-        "usd": 2484113.83,
-        "pulls": 8170,
+        "usd": 2674342.09,
+        "pulls": 11607,
         "unpriced": 0,
         "stickerUsd": 50,
         "alley": {
-          "address": "0x668676e967e9c3820ee36ef9aadc115165ea5676",
-          "pulls": 7491,
-          "usd": 2458289.05,
+          "address": "0x75f16355482a9449160bE32CafEFA19905d6c42a",
+          "pulls": 10928,
+          "usd": 2649144.39,
           "rails": {
-            "wall": 83766.25,
-            "usdg": 791887.81,
-            "eth": 1575297.25,
-            "weth": 7337.74,
+            "wall": 92155.98,
+            "usdg": 962040.44,
+            "eth": 1587296.29,
+            "weth": 7651.68,
             "credit": 0
           }
         },
         "claw": {
           "address": "0xc004e705ac4dd59c7f43f13934032105e4876b33",
           "pulls": 679,
-          "usd": 25824.78,
+          "usd": 25197.7,
           "creditPulls": 44,
           "emptyPulls": 0,
           "rails": {
             "wall": 8234.2,
             "usdg": 13589.2,
             "eth": 0,
-            "weth": 4001.41,
+            "weth": 3374.24,
             "credit": 0
           }
         },
@@ -120932,29 +120932,29 @@
             "game": "alley",
             "pulls": 159,
             "usd": 795000,
-            "paidIn": 785000,
+            "paidIn": 0,
             "valueOut": 733296,
-            "spread": 51704
+            "spread": -733296
           },
           {
             "id": "0xc8bc0784d34d2354b5587796c82bec0015cc029713776e1484eabbc8f35f3b25",
             "label": "Grail Pokemon $1000",
             "game": "alley",
-            "pulls": 540,
-            "usd": 540000,
-            "paidIn": 539000,
+            "pulls": 542,
+            "usd": 542000,
+            "paidIn": 0,
             "valueOut": 512402,
-            "spread": 26598
+            "spread": -512402
           },
           {
             "id": "0x0bdab3876f84f0dfa644dd909e4acdd2bd378396e06efad90d773afcf516a533",
             "label": "Legendary Pokemon $250",
             "game": "alley",
-            "pulls": 1254,
-            "usd": 313500,
-            "paidIn": 311250,
-            "valueOut": 296956,
-            "spread": 14294
+            "pulls": 1289,
+            "usd": 322250,
+            "paidIn": 79500,
+            "valueOut": 79293,
+            "spread": 207
           },
           {
             "id": "0xaf097979db2a6bbb5524e460d8903a8d7d849c93296190300f2f7ff3c915d4a4",
@@ -120962,99 +120962,159 @@
             "game": "alley",
             "pulls": 108,
             "usd": 270000,
-            "paidIn": 262500,
+            "paidIn": 0,
             "valueOut": 238525,
-            "spread": 23975
-          },
-          {
-            "id": "0x5c4fe79756fbff93c625267307923ca40541c2289c5d08383ad35227c5d7cb8f",
-            "label": "PSA 10 Pokemon $500",
-            "game": "alley",
-            "pulls": 229,
-            "usd": 114500,
-            "paidIn": 114500,
-            "valueOut": 103661,
-            "spread": 10839
+            "spread": -238525
           },
           {
             "id": "0x36fc1fab5926b0f7668bfe7ac0e89bd7daebff8cee6b837aab57d7879fe152a8",
             "label": "Elite Pokemon $50",
             "game": "alley",
-            "pulls": 2090,
-            "usd": 104500,
-            "paidIn": 103800,
-            "valueOut": 113011,
-            "spread": -9211
+            "pulls": 2718,
+            "usd": 135900,
+            "paidIn": 16850,
+            "valueOut": 16869,
+            "spread": -19
           },
           {
-            "id": "0x8561dfd2cd34b4812a9a99048027cca3af34c9c02cf4cd71c83b28c7522f25bc",
-            "label": "Hyper Pokemon $500",
+            "id": "0x5c4fe79756fbff93c625267307923ca40541c2289c5d08383ad35227c5d7cb8f",
+            "label": "PSA 10 Pokemon $500",
             "game": "alley",
-            "pulls": 133,
-            "usd": 66500,
-            "paidIn": 66500,
-            "valueOut": 61410,
-            "spread": 5090
+            "pulls": 231,
+            "usd": 115500,
+            "paidIn": 0,
+            "valueOut": 103661,
+            "spread": -103661
           },
           {
             "id": "0x4b2e8ac97cbdd59bfd0840c3ced449b27a9946bf0fa0d63a86ccff0660c23a83",
             "label": "Bronze Pokemon $100",
             "game": "alley",
-            "pulls": 585,
-            "usd": 58500,
-            "paidIn": 58500,
-            "valueOut": 63315,
-            "spread": -4815
+            "pulls": 725,
+            "usd": 72500,
+            "paidIn": 6800,
+            "valueOut": 7429,
+            "spread": -629
+          },
+          {
+            "id": "0x8561dfd2cd34b4812a9a99048027cca3af34c9c02cf4cd71c83b28c7522f25bc",
+            "label": "Hyper Pokemon $500",
+            "game": "alley",
+            "pulls": 145,
+            "usd": 72500,
+            "paidIn": 0,
+            "valueOut": 61410,
+            "spread": -61410
           },
           {
             "id": "0xb7a5cec46cfe185bb52f96f961b30190da8d8dfed5d71355ddd2e9642ba0670e",
             "label": "One Piece Ocean Blue $50",
             "game": "alley",
-            "pulls": 301,
-            "usd": 15050,
-            "paidIn": 14850,
-            "valueOut": 14704,
-            "spread": 146
-          },
-          {
-            "id": "0xca56bb38360f3948854b06a6456935fcb8562126826342012893a7c51907c740",
-            "label": "Basketball $100",
-            "game": "alley",
-            "pulls": 141,
-            "usd": 14100,
-            "paidIn": 14100,
-            "valueOut": 13999,
-            "spread": 101
-          },
-          {
-            "id": "0x2bd38bc79a2b369f98541794b8ec819bb2cf035c1f38fb70f51f17cc076b15cc",
-            "label": "Basketball $50",
-            "game": "alley",
-            "pulls": 250,
-            "usd": 12500,
-            "paidIn": 12500,
-            "valueOut": 13573,
-            "spread": -1073
+            "pulls": 1212,
+            "usd": 60600,
+            "paidIn": 3900,
+            "valueOut": 3636,
+            "spread": 264
           },
           {
             "id": "0x9920503d7b1610cdfb67a6879c09f21c79f59024b247948f6afc18a462f946fb",
             "label": "Starter Pokemon $25",
             "game": "alley",
-            "pulls": 462,
-            "usd": 11550,
-            "paidIn": 11550,
+            "pulls": 1220,
+            "usd": 30500,
+            "paidIn": 0,
             "valueOut": 12874,
-            "spread": -1324
+            "spread": -12874
+          },
+          {
+            "id": "0x2bd38bc79a2b369f98541794b8ec819bb2cf035c1f38fb70f51f17cc076b15cc",
+            "label": "Basketball $50",
+            "game": "alley",
+            "pulls": 400,
+            "usd": 20000,
+            "paidIn": 0,
+            "valueOut": 13573,
+            "spread": -13573
+          },
+          {
+            "id": "0x6266313dd05cb25a97541ccccf63938aaccfdb03bd5945f95b0db8a84f0c6db3",
+            "label": "Sports Mix $100",
+            "game": "alley",
+            "pulls": 182,
+            "usd": 18200,
+            "paidIn": 500,
+            "valueOut": 447,
+            "spread": 53
+          },
+          {
+            "id": "0xca56bb38360f3948854b06a6456935fcb8562126826342012893a7c51907c740",
+            "label": "Basketball $100",
+            "game": "alley",
+            "pulls": 158,
+            "usd": 15800,
+            "paidIn": 3300,
+            "valueOut": 2879,
+            "spread": 421
           },
           {
             "id": "0x089749ce3d560b2493f3ceb3ca3fcd7fdab323cab4cc53b2a82232acc9ada43e",
             "label": "One Piece Emperor $1000",
             "game": "alley",
-            "pulls": 11,
-            "usd": 11000,
-            "paidIn": 11000,
+            "pulls": 15,
+            "usd": 15000,
+            "paidIn": 0,
             "valueOut": 7940,
-            "spread": 3060
+            "spread": -7940
+          },
+          {
+            "id": "0x3416333e9daa1893b44f4646e6ac26365808f0a6a64c33e090eb11c1c7c41267",
+            "label": "Soccer $50",
+            "game": "alley",
+            "pulls": 221,
+            "usd": 11050,
+            "paidIn": 1100,
+            "valueOut": 1402,
+            "spread": -302
+          },
+          {
+            "id": "0xfdd23537922b73e1e407aca6616030feb5b7d810312fe455125c10405d1b4827",
+            "label": "Baseball $50",
+            "game": "alley",
+            "pulls": 213,
+            "usd": 10650,
+            "paidIn": 0,
+            "valueOut": 7042,
+            "spread": -7042
+          },
+          {
+            "id": "0xfa2438d92567a91e61b144da815ed64eb4e35ebdf9971cc418eafa8e8918de53",
+            "label": "Football $50",
+            "game": "alley",
+            "pulls": 204,
+            "usd": 10200,
+            "paidIn": 0,
+            "valueOut": 9656,
+            "spread": -9656
+          },
+          {
+            "id": "0xb179d909d3432e7e7a2b59e5043b50ae77e4a4c533f5b2688e2c7804b0fc1fa8",
+            "label": "Basketball $250",
+            "game": "alley",
+            "pulls": 39,
+            "usd": 9750,
+            "paidIn": 2500,
+            "valueOut": 2135,
+            "spread": 365
+          },
+          {
+            "id": "0xcc70b2ff1088d18ea1b275cfd864fc5788452f5677fe1aad87c7e985b81efca9",
+            "label": "All-Star Sports $500",
+            "game": "alley",
+            "pulls": 19,
+            "usd": 9500,
+            "paidIn": 0,
+            "valueOut": 13739,
+            "spread": -13739
           },
           {
             "id": "0xd14bfc8d3c8fea3dc70b0b446d36d7b6426128acc49d61c5c657cbcb66c4c63e",
@@ -121062,39 +121122,39 @@
             "game": "alley",
             "pulls": 19,
             "usd": 9500,
-            "paidIn": 9500,
+            "paidIn": 0,
             "valueOut": 11693,
-            "spread": -2193
+            "spread": -11693
           },
           {
-            "id": "0x6266313dd05cb25a97541ccccf63938aaccfdb03bd5945f95b0db8a84f0c6db3",
-            "label": "Sports Mix $100",
-            "game": "alley",
-            "pulls": 94,
-            "usd": 9400,
-            "paidIn": 9400,
-            "valueOut": 9975,
-            "spread": -575
-          },
-          {
-            "id": "0xb179d909d3432e7e7a2b59e5043b50ae77e4a4c533f5b2688e2c7804b0fc1fa8",
-            "label": "Basketball $250",
+            "id": "0xbb0228461dac9178d6c33c1daa1af807646e04e236c57b064bf9723782a0ac5d",
+            "label": "One Piece Crew $250",
             "game": "alley",
             "pulls": 37,
             "usd": 9250,
-            "paidIn": 9250,
-            "valueOut": 9510,
-            "spread": -260
+            "paidIn": 1000,
+            "valueOut": 830,
+            "spread": 170
           },
           {
-            "id": "0xcc70b2ff1088d18ea1b275cfd864fc5788452f5677fe1aad87c7e985b81efca9",
-            "label": "All-Star Sports $500",
+            "id": "0x8e239bc10cb455b567cea5aba5605376e6075e937b6080504a80dfcb43cfddcc",
+            "label": "Football $100",
             "game": "alley",
-            "pulls": 18,
-            "usd": 9000,
-            "paidIn": 9000,
-            "valueOut": 13739,
-            "spread": -4739
+            "pulls": 88,
+            "usd": 8800,
+            "paidIn": 300,
+            "valueOut": 210,
+            "spread": 90
+          },
+          {
+            "id": "0xd79cbcf325aa7415d80203c3caf475748f664c2434a4bf8a92e6030f33905cee",
+            "label": "Pokemon 151 & Friends $151",
+            "game": "alley",
+            "pulls": 55,
+            "usd": 8305,
+            "paidIn": 0,
+            "valueOut": 4382,
+            "spread": -4382
           },
           {
             "id": "0xc6549d6217282098b249dd846cb9eeb1dcc972fb0daf5e3b2f1a553c7deb0118",
@@ -121102,49 +121162,19 @@
             "game": "alley",
             "pulls": 33,
             "usd": 8250,
-            "paidIn": 8000,
-            "valueOut": 6941,
-            "spread": 1059
+            "paidIn": 3000,
+            "valueOut": 2687,
+            "spread": 313
           },
           {
-            "id": "0xfa2438d92567a91e61b144da815ed64eb4e35ebdf9971cc418eafa8e8918de53",
-            "label": "Football $50",
+            "id": "0xeacedb6e8e1b9bec4d2e1ba5ebefe288c15d4358b5db42a9372ad0a76960de02",
+            "label": "Football $250",
             "game": "alley",
-            "pulls": 154,
-            "usd": 7700,
-            "paidIn": 7700,
-            "valueOut": 9656,
-            "spread": -1956
-          },
-          {
-            "id": "0x8e239bc10cb455b567cea5aba5605376e6075e937b6080504a80dfcb43cfddcc",
-            "label": "Football $100",
-            "game": "alley",
-            "pulls": 77,
-            "usd": 7700,
-            "paidIn": 7700,
-            "valueOut": 7547,
-            "spread": 153
-          },
-          {
-            "id": "0xfdd23537922b73e1e407aca6616030feb5b7d810312fe455125c10405d1b4827",
-            "label": "Baseball $50",
-            "game": "alley",
-            "pulls": 134,
-            "usd": 6700,
-            "paidIn": 6700,
-            "valueOut": 7042,
-            "spread": -342
-          },
-          {
-            "id": "0xd79cbcf325aa7415d80203c3caf475748f664c2434a4bf8a92e6030f33905cee",
-            "label": "Pokemon 151 & Friends $151",
-            "game": "alley",
-            "pulls": 34,
-            "usd": 5134,
-            "paidIn": 5134,
-            "valueOut": 4382,
-            "spread": 752
+            "pulls": 21,
+            "usd": 5250,
+            "paidIn": 1000,
+            "valueOut": 915,
+            "spread": 85
           },
           {
             "id": "0xe60dbf4685cbe281fdf00865d1b2dbe38b35bdf44c2f202420e9a7275cec5034",
@@ -121152,19 +121182,9 @@
             "game": "alley",
             "pulls": 50,
             "usd": 5000,
-            "paidIn": 5000,
-            "valueOut": 4951,
-            "spread": 49
-          },
-          {
-            "id": "0xeacedb6e8e1b9bec4d2e1ba5ebefe288c15d4358b5db42a9372ad0a76960de02",
-            "label": "Football $250",
-            "game": "alley",
-            "pulls": 20,
-            "usd": 5000,
-            "paidIn": 4750,
-            "valueOut": 4719,
-            "spread": 31
+            "paidIn": 1500,
+            "valueOut": 1670,
+            "spread": -170
           },
           {
             "id": "0xd8d1003460442637a12129f59648f55b1f76294e751640442c15c344141602d6",
@@ -121172,9 +121192,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4976.75,
-            "paidIn": 4976.75,
+            "paidIn": 0,
             "valueOut": 5300,
-            "spread": -323.25
+            "spread": -5300
+          },
+          {
+            "id": "0xae7c601be3ec5106116b3e92a32f590575e82c9e4c7b2833cbcd71f08b8fcbd7",
+            "label": "Dragon Ball $50",
+            "game": "alley",
+            "pulls": 95,
+            "usd": 4750,
+            "paidIn": 300,
+            "valueOut": 238,
+            "spread": 62
           },
           {
             "id": "0x947503c6f53fb3a7318e6f0a7e4bcd611bda8bdffd9c5d426278c3c90bd895f9",
@@ -121190,31 +121220,21 @@
             "id": "0x3f0d871be07802733db95be59c345f8c4d427cd1d8c8930969d1327c59bd572f",
             "label": "Anime Pop Culture $75",
             "game": "alley",
-            "pulls": 52,
-            "usd": 3900,
-            "paidIn": 3900,
-            "valueOut": 6512,
-            "spread": -2612
+            "pulls": 53,
+            "usd": 3975,
+            "paidIn": 75,
+            "valueOut": 55,
+            "spread": 20
           },
           {
-            "id": "0xae7c601be3ec5106116b3e92a32f590575e82c9e4c7b2833cbcd71f08b8fcbd7",
-            "label": "Dragon Ball $50",
+            "id": "0x4ffaa0bf5fdb5704a04aa3d5c89a41322bff27fd5257deb926fe7f9956fb85b7",
+            "label": "Soccer $100",
             "game": "alley",
-            "pulls": 72,
-            "usd": 3600,
-            "paidIn": 3600,
-            "valueOut": 3390,
-            "spread": 210
-          },
-          {
-            "id": "0x3416333e9daa1893b44f4646e6ac26365808f0a6a64c33e090eb11c1c7c41267",
-            "label": "Soccer $50",
-            "game": "alley",
-            "pulls": 70,
-            "usd": 3500,
-            "paidIn": 3400,
-            "valueOut": 4374,
-            "spread": -974
+            "pulls": 31,
+            "usd": 3100,
+            "paidIn": 0,
+            "valueOut": 2458,
+            "spread": -2458
           },
           {
             "id": "0x6af216c5c14ce5dd8976eb7e5da87c9ba47373e36b0d0d77c007859cb42cbf93",
@@ -121222,29 +121242,9 @@
             "game": "alley",
             "pulls": 30,
             "usd": 3000,
-            "paidIn": 3000,
-            "valueOut": 2366,
-            "spread": 634
-          },
-          {
-            "id": "0x4ffaa0bf5fdb5704a04aa3d5c89a41322bff27fd5257deb926fe7f9956fb85b7",
-            "label": "Soccer $100",
-            "game": "alley",
-            "pulls": 27,
-            "usd": 2700,
-            "paidIn": 2700,
-            "valueOut": 2458,
-            "spread": 242
-          },
-          {
-            "id": "0xbb0228461dac9178d6c33c1daa1af807646e04e236c57b064bf9723782a0ac5d",
-            "label": "One Piece Crew $250",
-            "game": "alley",
-            "pulls": 9,
-            "usd": 2250,
-            "paidIn": 2250,
-            "valueOut": 1857,
-            "spread": 393
+            "paidIn": 300,
+            "valueOut": 175,
+            "spread": 125
           },
           {
             "id": "0xe8af869c2d35f5bb69f9891c10e9fc45bb5ec0ce5b5a195122460dbb92566907",
@@ -121252,9 +121252,19 @@
             "game": "alley",
             "pulls": 2,
             "usd": 1963.5,
-            "paidIn": 1963.5,
+            "paidIn": 0,
             "valueOut": 1918,
-            "spread": 45.5
+            "spread": -1918
+          },
+          {
+            "id": "0x1d3f9b7aa42e2c5b4958ee71281b1677dc9cda689c68cd00c4cf71c1a966d913",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 34,
+            "usd": 1699.66,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x4a09f81d72e5f77f1ead4f0c23d32f61390f92d6c4e4da1b8a708e7556156015",
@@ -121262,29 +121272,39 @@
             "game": "alley",
             "pulls": 15,
             "usd": 1500,
-            "paidIn": 1500,
+            "paidIn": 0,
             "valueOut": 1053,
-            "spread": 447
+            "spread": -1053
           },
           {
             "id": "0xaec2210bed7f6a7d6e96fd7ab7aaee7a639ac6ef55c4e8f7d2ef64bd883324e8",
             "label": "Riftbound $100",
             "game": "alley",
-            "pulls": 12,
-            "usd": 1200,
-            "paidIn": 1200,
-            "valueOut": 1039,
-            "spread": 161
+            "pulls": 13,
+            "usd": 1300,
+            "paidIn": 600,
+            "valueOut": 512,
+            "spread": 88
+          },
+          {
+            "id": "0xe38dc1635f6ee3cfbf21ccd6da3381d6f58a99afc1a612adddccc49e8ed401b7",
+            "label": "Soccer $250",
+            "game": "alley",
+            "pulls": 5,
+            "usd": 1250,
+            "paidIn": 250,
+            "valueOut": 140,
+            "spread": 110
           },
           {
             "id": "0x39c7de91ba42ca0659ecca51b307e49e53d9603dd239742eeda334b561d12215",
             "label": "Lorcana $50",
             "game": "alley",
-            "pulls": 21,
-            "usd": 1050,
-            "paidIn": 1050,
+            "pulls": 23,
+            "usd": 1150,
+            "paidIn": 0,
             "valueOut": 1450,
-            "spread": -400
+            "spread": -1450
           },
           {
             "id": "0x289d6514b16794ce35eedfe01c6919cf96d09966e25b18e3cb5aa22f9238fdff",
@@ -121292,9 +121312,9 @@
             "game": "alley",
             "pulls": 21,
             "usd": 1050,
-            "paidIn": 1050,
+            "paidIn": 0,
             "valueOut": 918,
-            "spread": 132
+            "spread": -918
           },
           {
             "id": "0x42f0f73fa98f4a707e105af5684583090f2b1fd2e9d526111d74e560ccd3c950",
@@ -121302,9 +121322,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 973.12,
-            "paidIn": 973.12,
+            "paidIn": 0,
             "valueOut": 730,
-            "spread": 243.12
+            "spread": -730
           },
           {
             "id": "0x0c3525b5a838ccb176a7e16938201f272682b71a7133d7e2cff0c07762e881a2",
@@ -121312,19 +121332,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 971.1,
-            "paidIn": 971.1,
+            "paidIn": 0,
             "valueOut": 1000,
-            "spread": -28.9
+            "spread": -1000
           },
           {
-            "id": "0xe38dc1635f6ee3cfbf21ccd6da3381d6f58a99afc1a612adddccc49e8ed401b7",
-            "label": "Soccer $250",
+            "id": "0x76eb2475fc1f4a29aee7c63e9edb151b0105fc105ef8341da6800261af5e4226",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 10,
+            "usd": 500,
+            "paidIn": 0,
+            "valueOut": 595,
+            "spread": -595
+          },
+          {
+            "id": "0x62e23b624facd1a55bca438ab039bcd33c1225a0380bae9d6a523bb8b27a45e8",
+            "label": "Alley machine",
             "game": "alley",
             "pulls": 2,
-            "usd": 500,
-            "paidIn": 500,
-            "valueOut": 360,
-            "spread": 140
+            "usd": 499.98,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5c424df158e2c83e260cebd766ece58865c0c7dc4ceb1495436b17a12e7535b3",
@@ -121332,9 +121362,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 490.4,
-            "paidIn": 490.4,
+            "paidIn": 0,
             "valueOut": 2500,
-            "spread": -2009.6
+            "spread": -2500
           },
           {
             "id": "0x67589fc17a2984b4e7d7bbdcf2f86cec2aeb10205b8ca7b3fe622cd6ec0fbd25",
@@ -121342,9 +121372,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 478.66,
-            "paidIn": 478.66,
+            "paidIn": 0,
             "valueOut": 250,
-            "spread": 228.66
+            "spread": -250
           },
           {
             "id": "0xe4bd3ae9e806973ac31868f19e14451ff2adbde2f933a22a86e81e1688abf8cf",
@@ -121352,9 +121382,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 472.1,
-            "paidIn": 472.1,
+            "paidIn": 0,
             "valueOut": 425,
-            "spread": 47.1
+            "spread": -425
           },
           {
             "id": "0x97188954d45257b110cb6e0ca59836dc1e49531f3a8054e157d6d986ad426827",
@@ -121362,9 +121392,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 467.45,
-            "paidIn": 467.45,
+            "paidIn": 0,
             "valueOut": 610,
-            "spread": -142.55
+            "spread": -610
           },
           {
             "id": "0xe366ed243fe96a61599c374ae526195808f3e52050bbaeb17bf94c1f0de19c50",
@@ -121372,9 +121402,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 450,
-            "paidIn": 450,
+            "paidIn": 0,
             "valueOut": 350,
-            "spread": 100
+            "spread": -350
+          },
+          {
+            "id": "0xf1434926894d53ef04b4f0978b96014ac3c14a953ad29ea5d0b845862572b272",
+            "label": "Riftbound $50",
+            "game": "alley",
+            "pulls": 8,
+            "usd": 400,
+            "paidIn": 0,
+            "valueOut": 298,
+            "spread": -298
           },
           {
             "id": "0x4425f1cb584f9bc7658744dbc55c4aede1307f4d255d828d38ac46025aeb9330",
@@ -121382,9 +121422,9 @@
             "game": "alley",
             "pulls": 4,
             "usd": 400,
-            "paidIn": 400,
+            "paidIn": 0,
             "valueOut": 337,
-            "spread": 63
+            "spread": -337
           },
           {
             "id": "0xb224a9d444ddd84baaf248951bb462b410f2006d09553a3d99cd0017693e17b2",
@@ -121392,29 +121432,29 @@
             "game": "alley",
             "pulls": 2,
             "usd": 400,
-            "paidIn": 400,
+            "paidIn": 0,
             "valueOut": 320,
-            "spread": 80
+            "spread": -320
           },
           {
-            "id": "0xf1434926894d53ef04b4f0978b96014ac3c14a953ad29ea5d0b845862572b272",
-            "label": "Riftbound $50",
+            "id": "0x5a8d6d2e69e274df0f855ab7095b00d407d75359ff4e8a5f42cc5acbf5c98687",
+            "label": "Alley machine",
             "game": "alley",
-            "pulls": 7,
-            "usd": 350,
-            "paidIn": 350,
-            "valueOut": 298,
-            "spread": 52
+            "pulls": 1,
+            "usd": 299,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
-            "id": "0x76eb2475fc1f4a29aee7c63e9edb151b0105fc105ef8341da6800261af5e4226",
+            "id": "0x08177937d63edce08e8437ca2e437d97145113e872324fae79ad4a185be0f216",
             "label": "Alley machine",
             "game": "alley",
             "pulls": 5,
-            "usd": 250,
-            "paidIn": 250,
-            "valueOut": 595,
-            "spread": -345
+            "usd": 249.85,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x499e895bc00bc1543dda2774805fecde8802ce3e62ffc1dc4e5d87ff35e8d097",
@@ -121422,9 +121462,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 227.66,
-            "paidIn": 227.66,
+            "paidIn": 0,
             "valueOut": 230,
-            "spread": -2.34
+            "spread": -230
           },
           {
             "id": "0x7aff45b23369f69768522d5121b4db9b34a8277100f0b80d622599e4bdd3c5ac",
@@ -121432,9 +121472,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 199.78,
-            "paidIn": 199.78,
+            "paidIn": 0,
             "valueOut": 204,
-            "spread": -4.22
+            "spread": -204
           },
           {
             "id": "0x984c05a2af3c2f326d7cfd857ad5d0ccd150e3d8428f3acd046e1496f1f762e9",
@@ -121442,9 +121482,19 @@
             "game": "alley",
             "pulls": 2,
             "usd": 199.54,
-            "paidIn": 199.54,
+            "paidIn": 0,
             "valueOut": 198,
-            "spread": 1.54
+            "spread": -198
+          },
+          {
+            "id": "0x36c59915eca7cdd68175d94bfdbb838707f872064363be3c3d58de637a5167c8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 4,
+            "usd": 199.44,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5bee28931d7f2e0c8f82437d7b52d55da9131f8745325756db4a0da3e1d7cf48",
@@ -121452,9 +121502,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 185.08,
-            "paidIn": 185.08,
+            "paidIn": 0,
             "valueOut": 310,
-            "spread": -124.92
+            "spread": -310
           },
           {
             "id": "0x33655c78e633406582b211b3a7bd5288c95ebe868d028abd3ced1bcfc479f0cd",
@@ -121462,9 +121512,49 @@
             "game": "alley",
             "pulls": 4,
             "usd": 175.08,
-            "paidIn": 175.08,
+            "paidIn": 0,
             "valueOut": 259,
-            "spread": -83.92
+            "spread": -259
+          },
+          {
+            "id": "0x78834ecac556a87d0959319dcb9ae28af78f55de92c9ae8a54d0fcd846ff9574",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 166.54,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x1b23c70d8c934d9b3190784f1c56a6227a891fa0ed05de9bcdee916d448081b3",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 6,
+            "usd": 149.94,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x07d2825094a26b69c290291ad76e4bd29a9145d44000242ca2c0270a4d308976",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 149.94,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd54c964f8fa1317b06c752dcff28067c526f4a9994545868aa37e97aa7191abe",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 149.52,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xbbc577eede4892ba4964f5fa193f6e8f2ccb78e43246cce819637da4df9b0ff2",
@@ -121472,9 +121562,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 147.05,
-            "paidIn": 147.05,
+            "paidIn": 0,
             "valueOut": 215,
-            "spread": -67.95
+            "spread": -215
           },
           {
             "id": "0x4a7d3354a44155e12435bd767b6be31630351ea9e1d743b255a2f3b2a5616594",
@@ -121482,9 +121572,69 @@
             "game": "alley",
             "pulls": 1,
             "usd": 147.01,
-            "paidIn": 147.01,
+            "paidIn": 0,
             "valueOut": 155,
-            "spread": -7.99
+            "spread": -155
+          },
+          {
+            "id": "0xbfc3c21b310a7cf9e20843e4b418419061e72c0464d5241016818592f539103a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 131.76,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5064ed4d91a2a29805c6076676aaa3ce128912bd099c16e731ddff6d41602f08",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 129,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x85127f256aee1a25a767afaaa9e132357d3ee13fdc03e1722e585094227d4f70",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 8,
+            "usd": 128,
+            "paidIn": 0,
+            "valueOut": 247,
+            "spread": -247
+          },
+          {
+            "id": "0x3774263ad49a94b94de38dfc3c2da3186e74059a20f85a9011d8dc63d655e10d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 124.11,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x65ae92d54222c7ae40146ff5a33d195305ac09ba52354de49a9267feea8bb8fa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 120,
+            "paidIn": 0,
+            "valueOut": 40,
+            "spread": -40
+          },
+          {
+            "id": "0x810a05a6b63223e0f9b7dd587b7371e91eff68d352c963ff001ce7fc7e7a05a3",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 107.7,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x866aff8faac0c713f4d49f69a0a9a118ecda6d4d8cd5e066e35bcb506a5a8ab3",
@@ -121492,9 +121642,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 106.9,
-            "paidIn": 106.9,
+            "paidIn": 0,
             "valueOut": 85,
-            "spread": 21.9
+            "spread": -85
           },
           {
             "id": "0x85699f63938beb5f96923b0852f3fc47889431c6c627524b6c0175bb747e13ee",
@@ -121502,9 +121652,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.93,
-            "paidIn": 99.93,
+            "paidIn": 0,
             "valueOut": 175,
-            "spread": -75.07
+            "spread": -175
+          },
+          {
+            "id": "0x5093787db7d63c9e56b182bc7947e145999cec3b7df51ebb0e515f55fbd50d28",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.92,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xbbd61f5514a6b0253693f76a064390040fa39318c6fec79a8b59c52c8d444695",
@@ -121512,9 +121672,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.91,
-            "paidIn": 99.91,
+            "paidIn": 0,
             "valueOut": 92,
-            "spread": 7.91
+            "spread": -92
+          },
+          {
+            "id": "0x94d39122917d3ab72150ce930f57fe8929ff962624480d37f10382cc4a02b0c4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.9,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x69b9517fe8dcfd02e64f09c52f1f6a9c0b245819c6479544f756dd737fd6666c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.88,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xf867f31834fa70af3e13eb255c239be91bc767f8e4ca156c9601ad0faccad707",
@@ -121522,9 +121702,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.87,
-            "paidIn": 99.87,
+            "paidIn": 0,
             "valueOut": 90,
-            "spread": 9.87
+            "spread": -90
+          },
+          {
+            "id": "0x8a09cebfa5fa2b16a2f774f07627d0af5565db1437687dfcf51e88e0d2d6613c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.86,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x8be44b8e077dc2212b0c11118623cc8933d8ab828597bbaf18826c0cd657c3cc",
@@ -121532,9 +121722,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.83,
-            "paidIn": 99.83,
+            "paidIn": 0,
             "valueOut": 75,
-            "spread": 24.83
+            "spread": -75
+          },
+          {
+            "id": "0x6e62a74648808cbf1caa5d50c4b0bd0194258ee956b9449aaeb6f2063c389f77",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.78,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x8ae1ab14f7d1da4d4b0adeb0de8f85de279a55e8425679a24cec9a84e1524275",
@@ -121542,9 +121742,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.75,
-            "paidIn": 99.75,
+            "paidIn": 0,
             "valueOut": 59,
-            "spread": 40.75
+            "spread": -59
           },
           {
             "id": "0xd36f6b8d00d267fd66eca1b7e567276c3e62211699000ad91997c9bf58957a38",
@@ -121552,9 +121752,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.69,
-            "paidIn": 99.69,
+            "paidIn": 0,
             "valueOut": 83,
-            "spread": 16.69
+            "spread": -83
+          },
+          {
+            "id": "0xac1834d708047205b5cc1b93eadbf6be50efb164d035668e8ed5916946ef31e0",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.6,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x528608610d35882c3aa8a302ebacef72f73153cf57ad7237f97eb01a16593b84",
@@ -121562,9 +121772,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.6,
-            "paidIn": 99.6,
+            "paidIn": 0,
             "valueOut": 85,
-            "spread": 14.6
+            "spread": -85
           },
           {
             "id": "0x941d679dff337ddf8225a4b69d55ba0c54cab0e99f0d520810f85663a694cb1a",
@@ -121572,9 +121782,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.54,
-            "paidIn": 99.54,
+            "paidIn": 0,
             "valueOut": 61,
-            "spread": 38.54
+            "spread": -61
+          },
+          {
+            "id": "0xe7797ee51d57e4ea1e06ddc4b6ee88eb3df890309f16b6ea7fa189d5ba548c7c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 99.46,
+            "paidIn": 0,
+            "valueOut": 250,
+            "spread": -250
           },
           {
             "id": "0x38216532b646216501c867be3939b913c0ff92eaa51153ae8fddbb905ac279fc",
@@ -121582,9 +121802,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.42,
-            "paidIn": 99.42,
+            "paidIn": 0,
             "valueOut": 88,
-            "spread": 11.42
+            "spread": -88
+          },
+          {
+            "id": "0xc033e5f7dcb5e5093065ce63757daf6ca316a88f6822ee3296e86073f2654ba3",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 99.38,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5e7ec715a827d106e2c61ab5e6529cb68e31bd6d8fe50dc2bb55a7fef5ec476a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 99.27,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5230f32f61587b203c50536c3420b86fc5a196d32989ed31dacc3a5cc2804b69",
@@ -121592,9 +121832,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.25,
-            "paidIn": 99.25,
+            "paidIn": 0,
             "valueOut": 59,
-            "spread": 40.25
+            "spread": -59
+          },
+          {
+            "id": "0x28c38765a1153455c8e56952b7392c5116eea07f4514272a974e2149e7e969cb",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 99.22,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xa20b5f1ffcdef9f38e5a1ee055275c09dfcde8f935bf71f099dfc692d845481b",
@@ -121602,9 +121852,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 99.07,
-            "paidIn": 99.07,
+            "paidIn": 0,
             "valueOut": 69,
-            "spread": 30.07
+            "spread": -69
+          },
+          {
+            "id": "0xb5309a18d56ee2c3a5b5d44841d90e3022e5997e674d75b0552f17ff98754018",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 98.94,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x3b3720428ce7fe2f3a870d16a0b8fdcc63b172cc915471275f34463d502f3358",
@@ -121612,9 +121872,49 @@
             "game": "alley",
             "pulls": 1,
             "usd": 98.56,
-            "paidIn": 98.56,
+            "paidIn": 0,
             "valueOut": 72,
-            "spread": 26.56
+            "spread": -72
+          },
+          {
+            "id": "0x426fe2484ea88513c390e9915d90e8feddfc69116dd23c105b008e0b494992e7",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 98.55,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x2d6caec70b63a61cc94ef1c4a1c5725ef7ad3e9a28b0aab371ab54438775832b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 98.3,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xf49fc01b30d31add838c8887f09a2c3807222e3d83ba29a5dc0b1a48ddde7fd4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 98.03,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xfa06e5dfd7798cb501fdcad06785dbfc75f6db98a6cf5d169c779d44bdb69501",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 97.56,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xbf40e75c5f2e03f7ad589006b105d374c65b7de53bed67e89b51ba3a1d77ed57",
@@ -121622,9 +121922,19 @@
             "game": "alley",
             "pulls": 2,
             "usd": 97.46,
-            "paidIn": 97.46,
+            "paidIn": 0,
             "valueOut": 132,
-            "spread": -34.54
+            "spread": -132
+          },
+          {
+            "id": "0x9e664d073748e1ce2b5bccb4586bf524562c73c821a0cbb7ccf8ed425f442c52",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 94.52,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x1fd3ba4e77cff9a45f7ca604e3b21dea6cffb62e0b9353581f05a568a5434f0f",
@@ -121632,9 +121942,19 @@
             "game": "alley",
             "pulls": 2,
             "usd": 94.4,
-            "paidIn": 94.4,
+            "paidIn": 0,
             "valueOut": 185,
-            "spread": -90.6
+            "spread": -185
+          },
+          {
+            "id": "0xb04094e0bed57d957c466da7d4f274efb2a193b56a3819d6ef24f716aa80c64c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 93.6,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5b5b2baad72820762e85b6f4e29f4208e4d8fe6276a7c39580870073a1efa05a",
@@ -121642,9 +121962,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 93.53,
-            "paidIn": 93.53,
+            "paidIn": 0,
             "valueOut": 80,
-            "spread": 13.53
+            "spread": -80
+          },
+          {
+            "id": "0x383e8009632371268807372e3ccd6dfacfd9ffed6731a3b28a810defe28a1d1a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 92.62,
+            "paidIn": 0,
+            "valueOut": 42,
+            "spread": -42
           },
           {
             "id": "0xddaa9d0b644acd335d3fc900ee9f01e89b184072cb5b4b257aeb3220a3beab49",
@@ -121652,9 +121982,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 91.54,
-            "paidIn": 91.54,
+            "paidIn": 0,
             "valueOut": 85,
-            "spread": 6.54
+            "spread": -85
           },
           {
             "id": "0x8769b64adc94cd81f475db50dfdc0f0efb274a5291eb817cdb51243885d84b31",
@@ -121662,9 +121992,59 @@
             "game": "alley",
             "pulls": 1,
             "usd": 91.45,
-            "paidIn": 91.45,
+            "paidIn": 0,
             "valueOut": 110,
-            "spread": -18.55
+            "spread": -110
+          },
+          {
+            "id": "0x31a8c14f242d0cd4d2ee92a3bd77b3a75a100b99a11315180bdfa2074678ca9e",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 90.48,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x71668572cda9c02a6df823aea5ae06eb3bde4143a3fbc876f2277840559e703b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 90.12,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x4435f9fc7d1ee66f848f8aea684208639d88e7abacb12552777260c62a25c79a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 89.85,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5e03a7a82cd75ea622f10deeef169386f67794958f1fd85634a9347c38e8aaae",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 88.86,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x84cc5e30023143a2e2c8b8dd445f7f76c40bafd9f51595e90c7674a4fbe21e92",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 88.71,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xd95a859ca7cbe85bc88a53983cbf2d0fcf215ef2808b2ff36836fc1619e07ae3",
@@ -121672,9 +122052,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 86.64,
-            "paidIn": 86.64,
+            "paidIn": 0,
             "valueOut": 80,
-            "spread": 6.64
+            "spread": -80
+          },
+          {
+            "id": "0x72ff3a74e1433d88fafc88a2f7fa87c40f690549cb5e721bac5e22b40e17ae19",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 85.6,
+            "paidIn": 0,
+            "valueOut": 155,
+            "spread": -155
+          },
+          {
+            "id": "0x7339c69ebcbbdf25d6c894d12705f7e900899d415cf108902ad2057bfe7f44f8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 84.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xd9b40d2456ce7faf0aaeada202d736912a9db546747215b2d29738782b07b88d",
@@ -121682,9 +122082,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 83.7,
-            "paidIn": 83.7,
+            "paidIn": 0,
             "valueOut": 80,
-            "spread": 3.7
+            "spread": -80
+          },
+          {
+            "id": "0xbebf2badb66af165051ed0f0bf667d570b2338a5f0614e03ed7edc5aa5f3751d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 83.42,
+            "paidIn": 0,
+            "valueOut": 40,
+            "spread": -40
           },
           {
             "id": "0x062d60f67a1948d86ce74375bc61bba3667acca926e15925ccb6013ee22d43f6",
@@ -121692,9 +122102,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 82.08,
-            "paidIn": 82.08,
+            "paidIn": 0,
             "valueOut": 95,
-            "spread": -12.92
+            "spread": -95
           },
           {
             "id": "0xa778807489ff13b387565df5ba3fe89c426bd63b479a3e888531af72cfbc0cf3",
@@ -121702,9 +122112,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 81.5,
-            "paidIn": 81.5,
+            "paidIn": 0,
             "valueOut": 65,
-            "spread": 16.5
+            "spread": -65
+          },
+          {
+            "id": "0x81c5139970fe3581768b89f6a877c005f3eb1866554a7bb1a0f5d4612ce87cfa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 4,
+            "usd": 81,
+            "paidIn": 0,
+            "valueOut": 93,
+            "spread": -93
           },
           {
             "id": "0x02b00f83fdfbdbe147ac7ccae23164317c3d4f2bb430ba29a5d35f9f8c79bcc8",
@@ -121712,19 +122132,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 81,
-            "paidIn": 81,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": 31
+            "spread": -50
           },
           {
-            "id": "0x85127f256aee1a25a767afaaa9e132357d3ee13fdc03e1722e585094227d4f70",
+            "id": "0x1cd2acab00d2f3a64e6474ffcb56ecb4df0fe7f074c29829e1e4719cfbcec187",
             "label": "Alley machine",
             "game": "alley",
-            "pulls": 5,
-            "usd": 80,
-            "paidIn": 80,
-            "valueOut": 247,
-            "spread": -167
+            "pulls": 2,
+            "usd": 80.6,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x2d1e6ecde3dac775d56a5c742aa88ab55727d7201b4c4554c832c21a2083ac06",
@@ -121732,9 +122152,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 78.01,
-            "paidIn": 78.01,
+            "paidIn": 0,
             "valueOut": 96,
-            "spread": -17.99
+            "spread": -96
           },
           {
             "id": "0x058eee9e831d49ed61fbc376480bc1a80e661dcd6f0db347221b5a18b11e8739",
@@ -121742,9 +122162,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 77.03,
-            "paidIn": 77.03,
+            "paidIn": 0,
             "valueOut": 67,
-            "spread": 10.03
+            "spread": -67
+          },
+          {
+            "id": "0x15e35a668edef08c4e5d3dfda201f795d303b73bd3ac63a067bf03aead36cff3",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 76.48,
+            "paidIn": 0,
+            "valueOut": 49,
+            "spread": -49
+          },
+          {
+            "id": "0xaae642b9fc2aa0b62c36162c165702e692c2f4677e7ea3adb08884e5f97d1d0a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 74.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xdc99929e8a1215975af23a5d954d4147ca814c0ec6a75b8bdefbb18d5d4049aa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 74.79,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x7caa3f21266d6a492819dfa30dbae30966affa4e8896e182e0e7b8257794c1b8",
@@ -121752,9 +122202,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 74.5,
-            "paidIn": 74.5,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": 24.5
+            "spread": -50
+          },
+          {
+            "id": "0x9e2982e17544403dd435239192c5f67a9e66d6b78290ab05d606beb81d449ab4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 74.34,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x13a107acc21df912433f98564e69d9e3cf8427ebe17d424efe612407289f889d",
@@ -121762,9 +122222,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 73.75,
-            "paidIn": 73.75,
+            "paidIn": 0,
             "valueOut": 53,
-            "spread": 20.75
+            "spread": -53
           },
           {
             "id": "0x81e1aa84a315f3368230ae98546c701a36638313d955907fcd718904cb343447",
@@ -121772,9 +122232,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 72.34,
-            "paidIn": 72.34,
+            "paidIn": 0,
             "valueOut": 280,
-            "spread": -207.66
+            "spread": -280
           },
           {
             "id": "0x83ba75524c8fa731fa7466d39bb2f0c39eebfc29a6c4e105342cc93b7d89419c",
@@ -121782,9 +122242,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 71.25,
-            "paidIn": 71.25,
+            "paidIn": 0,
             "valueOut": 85,
-            "spread": -13.75
+            "spread": -85
           },
           {
             "id": "0xe5413cd977ec63962325e3f2b171d4de5674363ef09b1da552e6b7a4d7b433cf",
@@ -121792,9 +122252,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 70.09,
-            "paidIn": 70.09,
+            "paidIn": 0,
             "valueOut": 60,
-            "spread": 10.09
+            "spread": -60
           },
           {
             "id": "0x44d9043fd523bd1479d9c4cc445cafed2589a33445fdcce986c731005652f558",
@@ -121802,9 +122262,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 69.48,
-            "paidIn": 69.48,
+            "paidIn": 0,
             "valueOut": 109,
-            "spread": -39.52
+            "spread": -109
           },
           {
             "id": "0x4040d04ff32be1616ccd126ec9650fbd7731678df3de3d9aa8a9e9509171bcbe",
@@ -121812,9 +122272,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 68.6,
-            "paidIn": 68.6,
+            "paidIn": 0,
             "valueOut": 80,
-            "spread": -11.4
+            "spread": -80
           },
           {
             "id": "0x7e2d036cdd3cdd9c37c9de8d7a1605ccaa639b93633fe9e97b58b47a09a30a74",
@@ -121822,9 +122282,19 @@
             "game": "alley",
             "pulls": 2,
             "usd": 68.5,
-            "paidIn": 68.5,
+            "paidIn": 0,
             "valueOut": 163,
-            "spread": -94.5
+            "spread": -163
+          },
+          {
+            "id": "0x0cbad4e46099e7d2813cc6ce411c43eacbba1b5e6288e562373be9613362adb1",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 66.04,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x9c697709ea0386181634366b2cfd89427a4467bf3054e8bbb529ba59d33a2020",
@@ -121832,9 +122302,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 65.38,
-            "paidIn": 65.38,
+            "paidIn": 0,
             "valueOut": 66,
-            "spread": -0.62
+            "spread": -66
           },
           {
             "id": "0xa48c22ac34bd3f14de89ff57facbb18f456b7d2f3eb2e73bf5e0ac48a668eef2",
@@ -121842,9 +122312,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 64.51,
-            "paidIn": 64.51,
+            "paidIn": 0,
             "valueOut": 90,
-            "spread": -25.49
+            "spread": -90
+          },
+          {
+            "id": "0x0245903c1e588ca371005d2f28cc0d6c49519cfd1ff78da7f7ffa16f0aa585d8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 63.55,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x9c54a5eeb071cad9880d0e8e3b9afde7383f7b89c47aae2c647aa768da31722d",
@@ -121852,9 +122332,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 63.14,
-            "paidIn": 63.14,
+            "paidIn": 0,
             "valueOut": 62,
-            "spread": 1.14
+            "spread": -62
           },
           {
             "id": "0xf90a4eca0e966caddbcaf8f2a03286001a019e8cbf810979636839c54e13314e",
@@ -121862,9 +122342,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 61.29,
-            "paidIn": 61.29,
+            "paidIn": 0,
             "valueOut": 86,
-            "spread": -24.71
+            "spread": -86
+          },
+          {
+            "id": "0x5da33d66ca1124e547a3010ea16ca8e73c7d9b8c895347b9e76bc16c78b4845d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 59.66,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x34c2c31daaff4715e5456946297c502a88b041831392d40a512e6949fcdf6115",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 59.5,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xb1d9deed8316ffca0e12fea4eec6651a2dd93b55e09893fe291da57868218e00",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 58.26,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x43a3e23e2cce01cce91f19a5b887578ef48023f46e1fcf82af90de9aba12c410",
@@ -121872,9 +122382,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 57.47,
-            "paidIn": 57.47,
+            "paidIn": 0,
             "valueOut": 60,
-            "spread": -2.53
+            "spread": -60
           },
           {
             "id": "0x95eb6352d02473c101ed2d7bfb825c4c445bc4e6a9ca400f613653ede25cf6d3",
@@ -121882,9 +122392,19 @@
             "game": "alley",
             "pulls": 2,
             "usd": 52.32,
-            "paidIn": 52.32,
+            "paidIn": 0,
             "valueOut": 145,
-            "spread": -92.68
+            "spread": -145
+          },
+          {
+            "id": "0x31848118316948afbfb92d989332681818f7673fa7f8d13387af12a0788442ba",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 50,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5da1393564f5c98be3e177e3b9e1fdaf3efaf9c5088ab9d5ae313a8a65568ed1",
@@ -121897,14 +122417,154 @@
             "spread": 0
           },
           {
-            "id": "0xe7797ee51d57e4ea1e06ddc4b6ee88eb3df890309f16b6ea7fa189d5ba548c7c",
+            "id": "0x48f85c91d24d5e3128b3150a2b9ca87c24399ff5d2dc7045c7b68c14654aa588",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 49.96,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xe079bd717f6c830fb7a0408fa62990299a114c805ec1283cb40925bbd761bb87",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 49.94,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd507bdf9e082d7a447c555d2d029a319e7d3b967758e1708b72cdfdc193a9459",
             "label": "Alley machine",
             "game": "alley",
             "pulls": 1,
-            "usd": 49.73,
-            "paidIn": 49.73,
-            "valueOut": 250,
-            "spread": -200.27
+            "usd": 49.91,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xe2233be0f61bf2c800458e348a535fc7120d905c824bf2b78a84e57614def7bf",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.87,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x12164663d885e87f6b4e88b28840b135bb51f9631ad4a6afc8930dcfa075c2c5",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.83,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xc86221dc5f3555274ca9b1c28187557e930cbfdf03b7c674f007b5c756b14525",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.78,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x96041d15ce7e0c6d1916ba1f05b04e31716bf57989d56eb31436cb5148e5aeb6",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.76,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x8648d6da83aa8629155b5ae52098e7cff55207fdf9f21374df20d867173c7094",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.72,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd9426b6e88bf00d208cbab8eab25f723457368764a69cf78d3c10dec741348d5",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.71,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd9cf2d4358161679b0ca420a424fdcb46e399a29ecf272336069598048469ac0",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.68,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x1bf11c7629fcfbf69529c6453857f048daf9acd3971f5636b2776c12bfd00cfa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.64,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x7a76ce035d5ea01bc7d59528f7f83263ef32b4b5631abf5ac51ca3eae2b85299",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.61,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x8de7c3120e9e5e2936453202da2f3689fc48de4a93a9823ef086f9425447e9aa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.58,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xdf166a8431440acea126e4e661196179999942f3979555c2b464f8d336e94d33",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 49.52,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x3b16e782b8583a9d1cc4a243e1756b6b804e1e790408f10628f434b078ca8e88",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.52,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xbd2312d1bcda25dc1f7272a9286b5aa3e3e10de1c4e04bf75edce544bf1a5495",
@@ -121912,9 +122572,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 49.49,
-            "paidIn": 49.49,
+            "paidIn": 0,
             "valueOut": 29,
-            "spread": 20.49
+            "spread": -29
+          },
+          {
+            "id": "0xf8b626960abc954fa5f08aa4644125a4909a47e749e5b0d35fd818a585805106",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.43,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x140d01d4fd344cf45b7d87df613e4909283d83995685496d21632aad2c7cfd09",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 49.4,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x0cfaa699e4745ae83527e2765e31b5541d1b12c3a2072cae22fa18216a10124d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.39,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xaf751a05e5370ae3d285a39cf258a04a31a2b4e81e2af4c9dc90bb92019a97a9",
@@ -121922,9 +122612,49 @@
             "game": "alley",
             "pulls": 1,
             "usd": 49.27,
-            "paidIn": 49.27,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": 9.27
+            "spread": -40
+          },
+          {
+            "id": "0x4e247beb606dc516338a0e98265249983340db157a4645f7106f98233ecb54b9",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.25,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x667f4c52174f04d0bc04b9e39c551f2389662ab0ec48cc5800b5d741fad4f269",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.23,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5162abc4af7c4abb115c6ebc7e7b16c16d93dd0081141aceefaa581b8d62fe07",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.13,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x678634b3086eff307b6e23bacf6c8f0c6a0c9bac34c03f31dd3de4b796f6dfb2",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.11,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5c34519cbccd4d201f466d1f82c8711031f226d34782bbca697df469f2374038",
@@ -121932,9 +122662,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 49.09,
-            "paidIn": 49.09,
+            "paidIn": 0,
             "valueOut": 33,
-            "spread": 16.09
+            "spread": -33
+          },
+          {
+            "id": "0x812d2f8439f2a8ab2b4025722d556e374a75c21f3267ad978d17e53b14ec23ab",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 49.04,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xa98e5fd05993ae9d85053df9d8afb52f2bd1832d4e066cefaa0a38789d2f54fa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.96,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x7837826fbe0d1e812b2ee5feba884ac66de3e0f701d646aaa911702e6591a35f",
@@ -121942,9 +122692,79 @@
             "game": "alley",
             "pulls": 1,
             "usd": 48.92,
-            "paidIn": 48.92,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": 8.92
+            "spread": -40
+          },
+          {
+            "id": "0xb5cbe62cc84d77a864caf4d1f64312db37687e297139e2bfbad831d9cbd43d16",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.61,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x0eebbc26670916911c0ebf19d63c23751769d6760f45ce16e6ea48164ab53df0",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.59,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x42db9c9d5307690c719c9ad6d8727863fd1d4891631b8dbe17b8be4e1195c31e",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.53,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xb82ce11b357936dfcdf88da2470defa29a437d7667ea22464c603b923e04410a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.47,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x308e3ad60cf09aa20c690fa709b24daa43f7974d21b60bb713a600fcde472ed6",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.37,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x0df6fabcf3c1c226cca251c1821220e427f3bc64098061734c89814379267ac4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.29,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5dcc603a1d3da01d6a00dba0afe38712ba71949d8cf0f9450a33c06f42b46ff7",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.2,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xd39c990edcb4259115e435af60520bb8ed4a5ea6b5d9c1c45dd500f6cda08bc0",
@@ -121952,9 +122772,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 48.13,
-            "paidIn": 48.13,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": 8.13
+            "spread": -40
           },
           {
             "id": "0x08a41abb67f81853a1c05228e47f6a14248d55c3932df8ef1ab79ae96e69e570",
@@ -121962,9 +122782,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 48.12,
-            "paidIn": 48.12,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": 3.12
+            "spread": -45
+          },
+          {
+            "id": "0xc33c4ed018c3f56e97f8b6973aedeec457bebdaf8f78785b90167dd563bc8f84",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 48.08,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xa928583714adba395686a63dbe9bb966c46efda269e060bef933dbbdcac81b35",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 47.92,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x6525da374d1d37a4ccc111bd255dcb19175c967508f0f32c48a8c66de841b935",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 47.9,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xc3b5c87c5597f63b8c9e3bcbe64ca54ef827c8c7ff78ca714ed4aa972c42f2ea",
@@ -121972,9 +122822,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 47.88,
-            "paidIn": 47.88,
+            "paidIn": 0,
             "valueOut": 30,
-            "spread": 17.88
+            "spread": -30
+          },
+          {
+            "id": "0xad6c31b147657fb6d2dd5cf8864800c71e73a9f7ed0a46fba4f3a2a037b3f93a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 47.84,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x0cb1a6a4f2794e7fa3904e1fe7a8f6e8d071991453c317037cd4afd7212ba683",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 47.84,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x6c3d83af0738c8de2f78c0f1b5297727adfa137b892cc80d9abdfc48e964f12c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 47.78,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xfb241dce7f630af37339ab7e050f519d8b9037216a11f679cc47a88eddb0096b",
@@ -121982,9 +122862,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 47.56,
-            "paidIn": 47.56,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": 2.56
+            "spread": -45
+          },
+          {
+            "id": "0xe7ae0d73485ef0a3af8ecd86a448fff7347a48fc213c1c61a62c34edcf7b098e",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 47.44,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x05f09a64048e815d52bdb13b7d8aa1a0bf86d17664b198b5b7d3f7bc7d3beaf2",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 47.39,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x026e015f066d652b4e5656215beb7221cc6f79e4a0e4ba3855f33b7e49b4e834",
@@ -121992,9 +122892,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 47.23,
-            "paidIn": 47.23,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": 7.23
+            "spread": -40
           },
           {
             "id": "0x205c3053ea95186fa1ab259360578156ffd7a37a9ca5876ffcffeb20ecf05e8c",
@@ -122002,9 +122902,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 47.05,
-            "paidIn": 47.05,
+            "paidIn": 0,
             "valueOut": 25,
-            "spread": 22.05
+            "spread": -25
           },
           {
             "id": "0x5dad5f0b8ebc4a66166d3f9409f86d7c89795b9c1eb40e139f63afab8a3ca65b",
@@ -122012,19 +122912,79 @@
             "game": "alley",
             "pulls": 1,
             "usd": 47.04,
-            "paidIn": 47.04,
+            "paidIn": 0,
             "valueOut": 55,
-            "spread": -7.96
+            "spread": -55
           },
           {
-            "id": "0x383e8009632371268807372e3ccd6dfacfd9ffed6731a3b28a810defe28a1d1a",
+            "id": "0x8633c44a30bf104da5f4101f26b39b66cee6e3fa0a2a51cebc658433fc66be90",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 4,
+            "usd": 47,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd41098955c01a76046dcd3f23e6c2f4784f2ee29952500fa8bd3a123f4ec39b0",
             "label": "Alley machine",
             "game": "alley",
             "pulls": 1,
-            "usd": 46.31,
-            "paidIn": 46.31,
-            "valueOut": 42,
-            "spread": 4.31
+            "usd": 46.87,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xf38d7f34aa13d2e00a315e8d6c525ac9b21b5bd8440caea64f0cc05f7399c523",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 46.86,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x2d0a3f0248a915d5439ae485b549fa9bf1c1f502d04da2e3ba7d310e2205cbf0",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 46.83,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xf3a62331a25bc82937439a858693e05007a0b6989fcd36b6dd10a341c3054217",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 46.81,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x9b13c0e6625919528ded17443b3ec34943ba6924d5468e026c4f1b3f83583dbb",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 46.36,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x26787427b3f36c0add9d85fbe15c5260f43bf827b676c5c834ad4e6c85c49bd4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 46.32,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x96543b49ebb574526a8041d2df41a6ba0b758e58dc804e88a7be397ca5ea20de",
@@ -122032,9 +122992,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 46.13,
-            "paidIn": 46.13,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": 1.13
+            "spread": -45
           },
           {
             "id": "0x770aa632b456ccad4f28983aff7a4e1a16f8faa9e98d938a6a2e42d87887fe76",
@@ -122042,9 +123002,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 45.85,
-            "paidIn": 45.85,
+            "paidIn": 0,
             "valueOut": 30,
-            "spread": 15.85
+            "spread": -30
           },
           {
             "id": "0x6ce4646a815da01095e1ca5e76de83b81852a9ba7d8e2764ae623c476794fb8f",
@@ -122052,9 +123012,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 45.51,
-            "paidIn": 45.51,
+            "paidIn": 0,
             "valueOut": 32,
-            "spread": 13.51
+            "spread": -32
           },
           {
             "id": "0xf5d546d13cb1be7d384f7ea9f447b0da48d315c01c3849fa37a2cb813b89df93",
@@ -122062,9 +123022,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 45.12,
-            "paidIn": 45.12,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -4.88
+            "spread": -50
           },
           {
             "id": "0x23384ea10a1ed30eb942c22a208a870a388f58a3e1cbe9bafcf4818a9e3ce08b",
@@ -122072,9 +123032,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 45.04,
-            "paidIn": 45.04,
+            "paidIn": 0,
             "valueOut": 35,
-            "spread": 10.04
+            "spread": -35
+          },
+          {
+            "id": "0xc237909349767038e94db5d58d939aac3c18a6974909c743eb31efa42471cf51",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 44.74,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x90e339c3bd578081b0f9a4db967a32155f705a273c682df5df814cd2a8b516c9",
@@ -122082,9 +123052,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 44.67,
-            "paidIn": 44.67,
+            "paidIn": 0,
             "valueOut": 44,
-            "spread": 0.67
+            "spread": -44
+          },
+          {
+            "id": "0x7f2d750f7add532769dfb1effdc5bbe218be8b958253c38d6c25b7681439c847",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 44.65,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x8c600a8eb33e08eec90ad9ed3c20453180ef1f99fec6e187ba2f0c07b7e185d8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 44.64,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xe0ab03d9e6d39cad220a8bb1df4831174e373222a057469c453fb74a5168be87",
@@ -122092,9 +123082,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 44.11,
-            "paidIn": 44.11,
+            "paidIn": 0,
             "valueOut": 96,
-            "spread": -51.89
+            "spread": -96
+          },
+          {
+            "id": "0x328932c05ba9a6837262646a6a8a7a803761a11b6b96c8c55266de687010be64",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 44.04,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xe0570de9a34cdd13d7670caa01746c3a5b68b2f07a5f7d5b9d7bd38af217e01d",
@@ -122102,9 +123102,49 @@
             "game": "alley",
             "pulls": 2,
             "usd": 43.9,
-            "paidIn": 43.9,
+            "paidIn": 0,
             "valueOut": 79,
-            "spread": -35.1
+            "spread": -79
+          },
+          {
+            "id": "0x42b13eb71c386226b64ce606c0c31fe7b70c118272a798332ed00a91d4617a67",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 43.57,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x7eefaf83da9cfa826a85f4fd93fcd337ba3492792a7fd70df8c2999723d8188b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 43.41,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xbbdc39994dd5364bfd748e0f328f96c811cf5399d64607c30de44a3485d35315",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 43.37,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x58219191c6734036767eb376c916fe6ddd67deacb5ff2b7e98f3d14664c4e6b2",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 43.01,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x15d1aadf58d31df3b505812a61d57b04d1764bc83f1424156a4b979a2059e664",
@@ -122112,9 +123152,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 42.89,
-            "paidIn": 42.89,
+            "paidIn": 0,
             "valueOut": 32,
-            "spread": 10.89
+            "spread": -32
           },
           {
             "id": "0x31483ec14e0f9c8a529c053d2987ececbb516fc3d54de7c8ae0a8fbf64d453a2",
@@ -122122,9 +123162,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 42.85,
-            "paidIn": 42.85,
+            "paidIn": 0,
             "valueOut": 69,
-            "spread": -26.15
+            "spread": -69
           },
           {
             "id": "0x628795e3488887bbca790fd8122ffd74646d0c3ca6244f6124978a6a3373440a",
@@ -122132,19 +123172,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 42.83,
-            "paidIn": 42.83,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": 2.83
+            "spread": -40
           },
           {
-            "id": "0x72ff3a74e1433d88fafc88a2f7fa87c40f690549cb5e721bac5e22b40e17ae19",
+            "id": "0xd3c378d7aa3e25b44c671a6f663a44e38b5e1e95fc2cf5b4372ec5c03c1c015d",
             "label": "Alley machine",
             "game": "alley",
             "pulls": 1,
-            "usd": 42.8,
-            "paidIn": 42.8,
-            "valueOut": 155,
-            "spread": -112.2
+            "usd": 42.77,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x3b80207a1eddd31f2b9da2fbdfe5db9d468a7e65a5fd78a724fcd1baa863e3c8",
@@ -122152,9 +123192,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 42.5,
-            "paidIn": 42.5,
+            "paidIn": 0,
             "valueOut": 31,
-            "spread": 11.5
+            "spread": -31
+          },
+          {
+            "id": "0x7cece0dc41fd6ef7f3df4a2206c2933001d88c7cbc5c78c6ba4e89413ee88e53",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 42.37,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x7ea31eb3ae0d3b21fadf951638bee7e43da00914eb7ace9aad03d9124aae6da6",
@@ -122162,9 +123212,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 42.17,
-            "paidIn": 42.17,
+            "paidIn": 0,
             "valueOut": 77,
-            "spread": -34.83
+            "spread": -77
           },
           {
             "id": "0x6fa974b4f1cd841e9b7022e2a6387adfbe6aabf017876b5824c48fe116205b54",
@@ -122172,9 +123222,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 42.09,
-            "paidIn": 42.09,
+            "paidIn": 0,
             "valueOut": 41,
-            "spread": 1.09
+            "spread": -41
           },
           {
             "id": "0xacdaa396bbb04571197e2fa3b806b45d8386bbe61c2264d74de3f0fc4e715ca6",
@@ -122182,19 +123232,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 41.99,
-            "paidIn": 41.99,
+            "paidIn": 0,
             "valueOut": 33,
-            "spread": 8.99
+            "spread": -33
           },
           {
-            "id": "0xbebf2badb66af165051ed0f0bf667d570b2338a5f0614e03ed7edc5aa5f3751d",
+            "id": "0x55be6a945ddc9e74bfc9bbbcb50e699e63cb5fde1a4da99a96abafaa883a160a",
             "label": "Alley machine",
             "game": "alley",
             "pulls": 1,
-            "usd": 41.71,
-            "paidIn": 41.71,
-            "valueOut": 40,
-            "spread": 1.71
+            "usd": 41.95,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x9890a923ea7fae29cc83f4b3d6cd4e341f53d7cdb643383827d5d0278a42fe21",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 41.84,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x6ec6ff9a6f7da8ff9dbdfe8b80bb69c6f43e32483cbfbb1ef04b9e2adb221f42",
@@ -122202,9 +123262,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 41.67,
-            "paidIn": 41.67,
+            "paidIn": 0,
             "valueOut": 35,
-            "spread": 6.67
+            "spread": -35
+          },
+          {
+            "id": "0xfba6cccdf4bbaec856db1d4f5a93c1581ff265b960862530d0c0f58fb6e8879c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 41.55,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x0d3da4dae46a974ee6ec68fa9928d8cf553c4d754c075bf3ffd9738f003d0ac5",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 41.43,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x7b2cd25b6ca1e96990cf91c930be4494bb595798d602b3e00d1f8817314947a6",
@@ -122212,9 +123292,29 @@
             "game": "alley",
             "pulls": 2,
             "usd": 41.34,
-            "paidIn": 41.34,
+            "paidIn": 0,
             "valueOut": 133,
-            "spread": -91.66
+            "spread": -133
+          },
+          {
+            "id": "0xded303fbce358816ab280311a93a4777c2ecdb0140c471fb510cc9f6f8a26d4e",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 41.34,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x356f253a7f386abf447d518816ae33c1f885cda92a867c1c7df28833dc506abd",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 41.23,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x1bb8d6d6e31014dd99b243e82cc911bc4dceead9c49a0f07b412da08b5836c7a",
@@ -122222,9 +123322,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 41.18,
-            "paidIn": 41.18,
+            "paidIn": 0,
             "valueOut": 46,
-            "spread": -4.82
+            "spread": -46
           },
           {
             "id": "0x811930bd7c3c456bcdc8b6d531da6789578f9e400759d95c3d0f3c9d40f76377",
@@ -122232,9 +123332,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 40.81,
-            "paidIn": 40.81,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -9.19
+            "spread": -50
           },
           {
             "id": "0xacf8e75739b4e93fef1799f8db5032f236b1b6dc958d38954785e8c8d8dcba38",
@@ -122242,9 +123342,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 40.79,
-            "paidIn": 40.79,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -9.21
+            "spread": -50
+          },
+          {
+            "id": "0x5d47eac6a69c23dc4c7392ed37cfe5c76d6a75554dcb63da3f9c4734350e5ff7",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 40.78,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x9f4d932d67a164ae96e9ef949afd10d6fa57cb5f4515b745892c4385eb928f7d",
@@ -122252,19 +123362,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 40.7,
-            "paidIn": 40.7,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": -4.3
-          },
-          {
-            "id": "0x81c5139970fe3581768b89f6a877c005f3eb1866554a7bb1a0f5d4612ce87cfa",
-            "label": "Alley machine",
-            "game": "alley",
-            "pulls": 2,
-            "usd": 40.5,
-            "paidIn": 40.5,
-            "valueOut": 93,
-            "spread": -52.5
+            "spread": -45
           },
           {
             "id": "0x32a04a1ddc3aa65ff0325bd9e7c4452516ab3a05754b5e1870ad6df307af8232",
@@ -122272,9 +123372,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 40.42,
-            "paidIn": 40.42,
+            "paidIn": 0,
             "valueOut": 55,
-            "spread": -14.58
+            "spread": -55
           },
           {
             "id": "0xcd79faca994c4f6b80182c196a692fb6447a24ca94de6e91f16c62a4fcc8a35f",
@@ -122282,19 +123382,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 40.2,
-            "paidIn": 40.2,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": -4.8
-          },
-          {
-            "id": "0x65ae92d54222c7ae40146ff5a33d195305ac09ba52354de49a9267feea8bb8fa",
-            "label": "Alley machine",
-            "game": "alley",
-            "pulls": 1,
-            "usd": 40,
-            "paidIn": 40,
-            "valueOut": 40,
-            "spread": 0
+            "spread": -45
           },
           {
             "id": "0x19783f06d02d710d716184fab8e94b779e4f20533866f61d776d3b2009560751",
@@ -122302,9 +123392,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 39.62,
-            "paidIn": 39.62,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -10.38
+            "spread": -50
+          },
+          {
+            "id": "0xbfc007562c63255d2938e9c8cbc32d7ceab49f7bb96f2b41aa2507953c13dcac",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 39.32,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x2684d03f8508a6121424ef1954aa225312d273612739b5a4a74f0204677756da",
@@ -122312,9 +123412,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 39.18,
-            "paidIn": 39.18,
+            "paidIn": 0,
             "valueOut": 32,
-            "spread": 7.18
+            "spread": -32
           },
           {
             "id": "0xf4cc1d8f00e1493bde5d9d4acaf5c104bfee8c40a9082263ffd5e79bdc623477",
@@ -122322,9 +123422,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 39.17,
-            "paidIn": 39.17,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -10.83
+            "spread": -50
+          },
+          {
+            "id": "0x8f63fe7e16172e8d3067de7276a3cc206ce9a11979d23b251bd92086859438df",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 38.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x0c4fd11b81353cfbfc8eceab26a7a9b32f0ecb2bff038c42a2e7077d8dfadc14",
@@ -122332,19 +123442,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 38.26,
-            "paidIn": 38.26,
+            "paidIn": 0,
             "valueOut": 48,
-            "spread": -9.74
-          },
-          {
-            "id": "0x15e35a668edef08c4e5d3dfda201f795d303b73bd3ac63a067bf03aead36cff3",
-            "label": "Alley machine",
-            "game": "alley",
-            "pulls": 1,
-            "usd": 38.24,
-            "paidIn": 38.24,
-            "valueOut": 49,
-            "spread": -10.76
+            "spread": -48
           },
           {
             "id": "0x44f05cc98d2b555ccd04aa2caf669028f4dc6ab6ac0a6d347b10a1ff25b7a9d3",
@@ -122352,9 +123452,49 @@
             "game": "alley",
             "pulls": 1,
             "usd": 37.95,
-            "paidIn": 37.95,
+            "paidIn": 0,
             "valueOut": 35,
-            "spread": 2.95
+            "spread": -35
+          },
+          {
+            "id": "0xf46f326a1d89f9f1563317521d3e15f21605e5b9c14a3ca27014a4c4ef10dd3b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 37.85,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x9f60577a82a4e57ea02f3b75bb9866546ce8c73d71fd5a7dcb8383872d9a6ba0",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 37.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xefb9b5e24fc292396e78b014cd20fd787d18e822c35aa2df32accbf941a04d1e",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 37.31,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xf65f96a254670040acf58ab04a2d15ebc4936873bbe6a195684795796c0a15af",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 37.24,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x1cb840db687def8beed4dedcb4e9b338f516e1a4b0c33744da3ad93a3876cef2",
@@ -122362,9 +123502,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 37.08,
-            "paidIn": 37.08,
+            "paidIn": 0,
             "valueOut": 36,
-            "spread": 1.08
+            "spread": -36
           },
           {
             "id": "0x85f8b8feb237f8fc2cad115f7e4b31af6e7bbeb0412af42d3d8bf1c938fb425c",
@@ -122372,9 +123512,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 37,
-            "paidIn": 37,
+            "paidIn": 0,
             "valueOut": 75,
-            "spread": -38
+            "spread": -75
+          },
+          {
+            "id": "0x3ee45f152ea3e593c92053791567f68d69e8c8643d36e32162ae0c71a757a966",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 36.58,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5f3794ea303f93318805458a19a8f27fc1681e3bc9ab3f733c7283de0856ce2d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 36.44,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xbaf940ac781298cd6be758430685aa0bd1a98c8de6206ddd3bdf5b9b7276d21b",
@@ -122382,9 +123542,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 36.43,
-            "paidIn": 36.43,
+            "paidIn": 0,
             "valueOut": 56,
-            "spread": -19.57
+            "spread": -56
           },
           {
             "id": "0x7f505c3ee55ba2a448928e0f661c750653f5296139a0bf21db561a99f418fb38",
@@ -122392,9 +123552,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 36.16,
-            "paidIn": 36.16,
+            "paidIn": 0,
             "valueOut": 25,
-            "spread": 11.16
+            "spread": -25
           },
           {
             "id": "0x23549c58d410c0abd28cc0fb3c33808ced31a630a9bfd305bdaf469c5f0939f0",
@@ -122402,9 +123562,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 36.15,
-            "paidIn": 36.15,
+            "paidIn": 0,
             "valueOut": 34,
-            "spread": 2.15
+            "spread": -34
           },
           {
             "id": "0xc7fba71a554a2029a2338b31d23cdd4bfd5e8bc16893ddcea4534e2382e721fb",
@@ -122412,9 +123572,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 36.06,
-            "paidIn": 36.06,
+            "paidIn": 0,
             "valueOut": 35,
-            "spread": 1.06
+            "spread": -35
           },
           {
             "id": "0xf077acea429e42ca4c8b3b187bcfb15c95254e4b9199d27040136b2bbabaf573",
@@ -122422,9 +123582,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 35.97,
-            "paidIn": 35.97,
+            "paidIn": 0,
             "valueOut": 58,
-            "spread": -22.03
+            "spread": -58
+          },
+          {
+            "id": "0x0e119dea119c61334a5b9399f12eef67b8e4b6513d996766e90d3342ede83d67",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 35.4,
+            "paidIn": 0,
+            "valueOut": 45,
+            "spread": -45
+          },
+          {
+            "id": "0x898dcf5322dca69a214e071fe5bc253426e107d1c8823a426128e371bcb93791",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 35.32,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x41dd2cb45989ef48f91d729b6a9f97b1fa8345cb7a66e74bca890813344d6715",
@@ -122432,9 +123612,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 33.7,
-            "paidIn": 33.7,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -16.3
+            "spread": -50
           },
           {
             "id": "0x6e02ef2096e2c9e031801663ee5a4c0b7aadea062c5a31f106fbf66bfb69ae7f",
@@ -122442,9 +123622,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 33.24,
-            "paidIn": 33.24,
+            "paidIn": 0,
             "valueOut": 38,
-            "spread": -4.76
+            "spread": -38
           },
           {
             "id": "0xc986321a9318828fbbe5bf17ba2a0e6b85a7fad101d16888683929a6e009fb4a",
@@ -122452,9 +123632,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 33.16,
-            "paidIn": 33.16,
+            "paidIn": 0,
             "valueOut": 55,
-            "spread": -21.84
+            "spread": -55
+          },
+          {
+            "id": "0x8416342ac68995663ff8f4327a64e92efe6dc2a7bcfbb4bc0afb024a9b58c7df",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 32.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x945d959784e5a8d136dc31f8a06f8303c19872e6c207b5b669234703ddababa3",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 32.66,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xc71013c4764acfcef0fd2e2250078a9d94812a5ca253b2b5aa1d5f1c55daaa2a",
@@ -122462,9 +123662,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 32.56,
-            "paidIn": 32.56,
+            "paidIn": 0,
             "valueOut": 31,
-            "spread": 1.56
+            "spread": -31
           },
           {
             "id": "0xb7363dc96345e2a75be3757066fe58849376dc530da05fc48e857816fa0f5f68",
@@ -122472,9 +123672,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 32.08,
-            "paidIn": 32.08,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": -12.92
+            "spread": -45
           },
           {
             "id": "0x94a02d9e56917b41212107a132d561aff48019595e52f24581115377064cdd45",
@@ -122482,9 +123682,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 31.76,
-            "paidIn": 31.76,
+            "paidIn": 0,
             "valueOut": 30,
-            "spread": 1.76
+            "spread": -30
           },
           {
             "id": "0x8fa72807f7318413be514665aad66d07d6324b75473860acc33b6d46cc8f3fdd",
@@ -122492,9 +123692,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 31.43,
-            "paidIn": 31.43,
+            "paidIn": 0,
             "valueOut": 43,
-            "spread": -11.57
+            "spread": -43
           },
           {
             "id": "0x90fdfcd2beacbea275632e1eba0892459e0be1cbdf8b161065dec7b6bbb11efe",
@@ -122502,9 +123702,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 30.78,
-            "paidIn": 30.78,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": -9.22
+            "spread": -40
           },
           {
             "id": "0x4823a824c409d93e20085249d2696ba2641c9e3b8d2868b07ee17c53515b37b5",
@@ -122512,9 +123712,49 @@
             "game": "alley",
             "pulls": 2,
             "usd": 30.64,
-            "paidIn": 30.64,
+            "paidIn": 0,
             "valueOut": 760,
-            "spread": -729.36
+            "spread": -760
+          },
+          {
+            "id": "0x2a056e8c7528eb7aadb5691232eb3a822c1bcda22624ff7e47c3c7e3c945fa0c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 30.38,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x72f8c96effb40f605aa35aa2f559f1aa3410625a630a8add3f706c0046f8a64a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 30.3,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xccb1693af1d67e552d0076e448f67bf4078642426b8a82dbfccb1a45cff1f9b8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 30.23,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x29069dad4d33721ffad5c4852f99e0587143b185cb7d2c1091bb7d676782d333",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 29.77,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xc01d503ef5565801a8c1d8add87149081c2f34097599ed9fb737020c25ac56d8",
@@ -122522,9 +123762,49 @@
             "game": "alley",
             "pulls": 1,
             "usd": 29.7,
-            "paidIn": 29.7,
+            "paidIn": 0,
             "valueOut": 33,
-            "spread": -3.3
+            "spread": -33
+          },
+          {
+            "id": "0xe8836f7172d45ab118de9af6f7953826584f2477647391fe7ee6425ac63977d6",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 29.04,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x616f3abd425042d0840a1f8df624e47e44ee0e4086410483a86d8b8edd428574",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 29,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x8b3e5cbc6ecf1f6e4549cbe572be073d69eac21bdcffde2ce72c2caff7f6355c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 28.56,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd6e3569d27f115fb595ad44e1b1a2a5378d0df7d3c1ab9d13c11e3187e934710",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 28.25,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x4186d7628626372542b7c456a0e46bb410bb547049de80974476ac47744a8ce4",
@@ -122532,9 +123812,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 27.59,
-            "paidIn": 27.59,
+            "paidIn": 0,
             "valueOut": 44,
-            "spread": -16.41
+            "spread": -44
+          },
+          {
+            "id": "0xa95da49c034d28a8e4e5f722c3fd85e8368a123304a76076227c16a097d9ca61",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 26.83,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xfc43bfe06222a8acaacb9552b7902e11e88ede9f08e9b30f3820ebcf3240b440",
@@ -122542,9 +123832,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 26.42,
-            "paidIn": 26.42,
+            "paidIn": 0,
             "valueOut": 35,
-            "spread": -8.58
+            "spread": -35
           },
           {
             "id": "0x60c25020cfd2574760e6f2c95d02b84c568a4b4cba14d5b308f96a1914bfe53a",
@@ -122552,9 +123842,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 25.72,
-            "paidIn": 25.72,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": -19.28
+            "spread": -45
           },
           {
             "id": "0x6c5ae3f436ebcaf56d1ab76b3f9bbf6c238589950c3e0d63ce423895f538773c",
@@ -122562,9 +123852,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 25.3,
-            "paidIn": 25.3,
+            "paidIn": 0,
             "valueOut": 85,
-            "spread": -59.7
+            "spread": -85
+          },
+          {
+            "id": "0x67eee7ee224a639243fde7e957aaf00242a5c2970fa21cf57e5d50d534d62db9",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 25.29,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x004facfb13331a1031bdf9354e0acb6c1cb9993e578eb8bc2c1ddb98b082d01b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 25.28,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xda22d8499687c7a8fe6ec9d922999731a153a7767b17496d0493d138eb0246c8",
@@ -122572,9 +123882,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 25.24,
-            "paidIn": 25.24,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": -14.76
+            "spread": -40
           },
           {
             "id": "0xf0637dcfcc87bdc264b41ed7f94a5360a1a1644ab99577044fbe6161c3223a73",
@@ -122582,9 +123892,129 @@
             "game": "alley",
             "pulls": 1,
             "usd": 25.16,
-            "paidIn": 25.16,
+            "paidIn": 0,
             "valueOut": 33,
-            "spread": -7.84
+            "spread": -33
+          },
+          {
+            "id": "0x1b95322347544a99aec3ef51e0df0e245ce15b78e83e9e267578dec6c6273713",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 25.03,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xa173c3f5eeca8d55cfc442231264f316517caef1cfebfbdf0d633fc745563d55",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.9,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x45fa9ef4d94c42d870dd003f4f0218e5c04596a00ee70a87336ae67d7b5ce58f",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.85,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x92667003e337268e4a2148b639aeaa0a8288159b9ad55a976129fa7d7c226c38",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.82,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x68b4cab9203b65e61a72da6caea73d94e1806d06e7f29fa25c03170e7ababffc",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.78,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x3ce066772567e4cbce12fb1f36ac9da08f8782d4686743b68d571e400a50484b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.71,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x7f68fd68ffba1148bea7aa3ecbe7f5a70095b3b5e47c77a91eddd7d4b520caf1",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.5,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x668dfc9a00bc481476a9c54ecfaa04598c69d02c0f509f9c789e2c9e3ac4260b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.31,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x7ba58bae5ccff5897cc4d2253b76b9906e54354e1f6cb08d5a322e0c2b5a2936",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.19,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xcb5ad56751edc541008ccc98076ce4dfca1595e2ae842c0e73892233bb4ebbdd",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 24.12,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x40d244cf6bc1cc59dc4f83d5b04d589a098efa5463024c51422126677b9840d8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 23.98,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x1a64259eb8d303c1cd85591f74cdfa6a01212be88290f1dd6ac2ecd5f97470b5",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 23.82,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xe967a8142215b7e2537ef7de8d4aeb8ebee033e2441dedc48578a1130f25c1ac",
@@ -122592,9 +124022,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 23.57,
-            "paidIn": 23.57,
+            "paidIn": 0,
             "valueOut": 45,
-            "spread": -21.43
+            "spread": -45
+          },
+          {
+            "id": "0xe0367a04888f6d6a238a2474012b21e7fcbc3f9ccb73d3f2f30f451eae34ebba",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 23.23,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x41ad49b592fcc25ff5364960d5e7daa13b76f21026a70fd183aa52d8cdfa7dae",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 22.92,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x6c2cb66b65d4aa5b299e0c29a5045264d0e398efd4b77256b2a2a0457264ae24",
@@ -122602,9 +124052,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 22.8,
-            "paidIn": 22.8,
+            "paidIn": 0,
             "valueOut": 40,
-            "spread": -17.2
+            "spread": -40
+          },
+          {
+            "id": "0x3f7c9b740c15e478de8920512775b48bb8553ca31c223ac8fbec57969eb1086f",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 22.55,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x090cacabf2f21c4b957f14c24f7cab05f7a7de55644a4795688f3c0e608da00d",
@@ -122612,9 +124072,19 @@
             "game": "alley",
             "pulls": 3,
             "usd": 22.5,
-            "paidIn": 22.5,
+            "paidIn": 0,
             "valueOut": 111,
-            "spread": -88.5
+            "spread": -111
+          },
+          {
+            "id": "0x96cb743f05899f481784a5368c9bb58e4d173a643afa4c206c15ead1d858c924",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 22.42,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x57bc1c2e9aa66bac550a77ded992a77098531021421d636418a1e04f2d0da423",
@@ -122622,9 +124092,59 @@
             "game": "alley",
             "pulls": 1,
             "usd": 22.37,
-            "paidIn": 22.37,
+            "paidIn": 0,
             "valueOut": 33,
-            "spread": -10.63
+            "spread": -33
+          },
+          {
+            "id": "0x6e93f27b1185b6f3bc72d6fdfa38bcb1b1a0be675a86818b97d72d3f0b6a949e",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 22.35,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x2c3b649e7243a0b26256631a16188a36e477fb051c04f2cd5b0d2fae8c6a9580",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 22.19,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x68942f85751cadbe475aac388646829dcaee12bab49cd40d85bc2b907531a235",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 21.69,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xe7d7538b0a4d1145ca83fb68d64944db8f7c4fa15f37edec8d0cb6f16b23b156",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 21.56,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x8a952ce3faf55ef618635223573b5db7d5d410d51f12f6c05ed6b498b9104ee4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 21.4,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xdb0fff9cad53bbbf6fe8a48aa30da2ac5d8c7c803bda9c09d20d4bb9602e5ffe",
@@ -122632,9 +124152,49 @@
             "game": "alley",
             "pulls": 1,
             "usd": 21.24,
-            "paidIn": 21.24,
+            "paidIn": 0,
             "valueOut": 55,
-            "spread": -33.76
+            "spread": -55
+          },
+          {
+            "id": "0x2728edd80e913bce76e3581460cc14e23b2330a841ddb26b8ca85103b5e7eef4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 21.17,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xe7fae215f8ee15111ca49802620c02bb1f5bd7d4476e70c8bca78abb584064d8",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 21.11,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x9d2069fa8d0f49f751e51ce3dd3bf53db84d9c9a51ceca455b3a22fa6f04b3ec",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 19.98,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xb9d33290d130c55caeaae3a491fe9211fa86dd47e8e7995af2c779fc91505780",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 19.84,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x3debaa6c43054f32c49a706d0e2d887f8bf31ebf46363828dd9d1d0c60444377",
@@ -122642,9 +124202,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 19.73,
-            "paidIn": 19.73,
+            "paidIn": 0,
             "valueOut": 21,
-            "spread": -1.27
+            "spread": -21
+          },
+          {
+            "id": "0xc03e7f4ef196af642bb2874e168bd51d0bcfe8345fac6c43a9998ed875f418d6",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 19.42,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x5b0e52aa0610fab68428439f6886657909a838e29386e5c623619b1432491d80",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 18.33,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xbd378bd526a40efeb83ae5bbd1e965a08dcf7eb2c74f7fee38b3a9d3b3926469",
@@ -122652,19 +124232,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 18.1,
-            "paidIn": 18.1,
+            "paidIn": 0,
             "valueOut": 115,
-            "spread": -96.9
+            "spread": -115
           },
           {
-            "id": "0x0e119dea119c61334a5b9399f12eef67b8e4b6513d996766e90d3342ede83d67",
+            "id": "0x68f35bd13ff7c947c40495746548bba6ffe32805d90c8138b1525e313d5d9f6b",
             "label": "Alley machine",
             "game": "alley",
             "pulls": 1,
-            "usd": 17.7,
-            "paidIn": 17.7,
-            "valueOut": 45,
-            "spread": -27.3
+            "usd": 17.3,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x811905ffe6839627234c9ebc700f2b87d19b6743ce94ba4bd11f85e48812bfe0",
@@ -122672,9 +124252,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 17.25,
-            "paidIn": 17.25,
+            "paidIn": 0,
             "valueOut": 20,
-            "spread": -2.75
+            "spread": -20
           },
           {
             "id": "0x01d7100fd0fcf989c187477a618af34d51f2c62ddf800d6cc1fa9afa2482e71b",
@@ -122682,9 +124262,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 17.2,
-            "paidIn": 17.2,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -32.8
+            "spread": -50
+          },
+          {
+            "id": "0x7dd901e93ce532d5695f9f1dbe88fa258a3ebc28ee8e4377e1f9cf44b63bbb2c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 16.85,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x01792329fe4db9e7829fde6784a37c3442facd6c5da9ba615e3af2c620ce629d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 15.83,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x8c9a3d740f8fd3ef4c5b6fff23eb587674bb8d526c42338ccf0136640aecf15a",
@@ -122692,9 +124292,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 15.8,
-            "paidIn": 15.8,
+            "paidIn": 0,
             "valueOut": 30,
-            "spread": -14.2
+            "spread": -30
+          },
+          {
+            "id": "0xff22e614af50a4117ad335b44c1059df36caf8598bc19d90b91be0c7285c3ff9",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 15.5,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd5e07512e591121610a058727e94cc8db1b396c61989d037f2705870743c0f66",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 15.46,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x57c84eb5c49aabc25cd61863a85a35b8cf78cbf46699c80f71c7e54bfc88793a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 15.45,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xe42d6c065a800b0541c77cf85af3e2356ddd2c25714889c0a4b71bc3c79b5dd5",
@@ -122702,9 +124332,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 15,
-            "paidIn": 15,
+            "paidIn": 0,
             "valueOut": 13,
-            "spread": 2
+            "spread": -13
+          },
+          {
+            "id": "0xa9e3015c2dd236471bc5b3ca3643083aee94e1d3a715b270dce6836c0d6e0844",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 3,
+            "usd": 14.85,
+            "paidIn": 0,
+            "valueOut": 206,
+            "spread": -206
           },
           {
             "id": "0x23b287b56579219603903a87cb164e8be4dc8aea8c8a554d64b5b0d0d6fdac67",
@@ -122712,9 +124352,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 14.69,
-            "paidIn": 14.69,
+            "paidIn": 0,
             "valueOut": 13,
-            "spread": 1.69
+            "spread": -13
+          },
+          {
+            "id": "0x342503c7edc9a0a4afda13d547a04d19d2097dca7fe0aec9a5a69c4fa66dad64",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 2,
+            "usd": 14.5,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x0161e3746c8a7dd8e1a913c8b0cee32e5a73d79c5eb7f46458191aa1e882e368",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 14.48,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x810bc85f24114b74d177e5a9723a1430255ee14c9c434f787b244fe184259eb2",
@@ -122722,9 +124382,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 14.22,
-            "paidIn": 14.22,
+            "paidIn": 0,
             "valueOut": 197,
-            "spread": -182.78
+            "spread": -197
           },
           {
             "id": "0xf0b7fe9e9ba826b70348dc0e6f3c7b3f5d5e17ead7b8078226ebe9d4a548eae3",
@@ -122732,9 +124392,39 @@
             "game": "alley",
             "pulls": 1,
             "usd": 13.61,
-            "paidIn": 13.61,
+            "paidIn": 0,
             "valueOut": 20,
-            "spread": -6.39
+            "spread": -20
+          },
+          {
+            "id": "0x5adb00e5991980e58182d89d16671c97a24a19d7b28ad1cba9a88752a254fee0",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 13.3,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x32622aac43001bf77d94dbaae9a3c3e0a4306fb9a39059e9dabfb5b08470977d",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 4,
+            "usd": 13,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x584a733b029301d6ff71c30b90858d06d1b20b138d69e442ae4b4b6a04e9a342",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 12.74,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x8bc4a0d2dd03d0a07aef77cbaf15ee6bf5de16294516ac52af3418914a99aedc",
@@ -122742,9 +124432,19 @@
             "game": "alley",
             "pulls": 1,
             "usd": 12.64,
-            "paidIn": 12.64,
+            "paidIn": 0,
             "valueOut": 250,
-            "spread": -237.36
+            "spread": -250
+          },
+          {
+            "id": "0xb15ef21c2db9ba28e1d4ff1393efd80b912b0f9674b17f54fe015cdcfe8ef1d4",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 10.97,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x724adb059f539eb4a7bc9dd3c5ee01bec916fd15b90ead4d06a4ccb71ea61d2c",
@@ -122752,9 +124452,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 10.63,
-            "paidIn": 10.63,
+            "paidIn": 0,
             "valueOut": 37,
-            "spread": -26.37
+            "spread": -37
+          },
+          {
+            "id": "0xcd3abf8fbe5d828d7f9728336e903e9a2d1c83d098dd9f249acf8ea59a99218a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 10.32,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x079634c56896c48aa7f2ace7fbb62f912fe0d9deed90990ae5ae3eef895bd287",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 10.04,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xf807f7ca2db863dacf86e3c0e66e6919930dd156ba55b7a69611e1f41b9565f2",
@@ -122762,19 +124482,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 10.01,
-            "paidIn": 10.01,
+            "paidIn": 0,
             "valueOut": 34,
-            "spread": -23.99
+            "spread": -34
           },
           {
-            "id": "0xa9e3015c2dd236471bc5b3ca3643083aee94e1d3a715b270dce6836c0d6e0844",
+            "id": "0xef3eb171aa2f26ab8690988da7118bf0ebb5b5f953c9bcb396ebb4e6baf569f5",
             "label": "Alley machine",
             "game": "alley",
-            "pulls": 2,
-            "usd": 9.9,
-            "paidIn": 9.9,
-            "valueOut": 206,
-            "spread": -196.1
+            "pulls": 1,
+            "usd": 9.91,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x330afed563c52702842e352acb5ac555c2e69cde489b5f7536ae173a80c06e0f",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 9.84,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x5d3e98fc61647de822bf4eea590f0a17a21b4b39099d5e6725c436d31d665efa",
@@ -122782,9 +124512,29 @@
             "game": "alley",
             "pulls": 2,
             "usd": 9.26,
-            "paidIn": 9.26,
+            "paidIn": 0,
             "valueOut": 220,
-            "spread": -210.74
+            "spread": -220
+          },
+          {
+            "id": "0xbdee55763267bb45a29bc13365ea57e917aca06ee33b169c69f534a6fbbad742",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 9.2,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xe3d5ba8fe1a319ca16167db079935c9d5413a96e3d5a4b7c32e01031700f0e70",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 9,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x4025dd73f46c808be62c2105ed115a4d243206b57fde4ce3b9e92bec047198ad",
@@ -122792,9 +124542,9 @@
             "game": "alley",
             "pulls": 2,
             "usd": 8.66,
-            "paidIn": 8.66,
+            "paidIn": 0,
             "valueOut": 102,
-            "spread": -93.34
+            "spread": -102
           },
           {
             "id": "0x36ce24e593360f8b842464d9d2137be279252d3640724f43713b28458620667d",
@@ -122802,9 +124552,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 8.15,
-            "paidIn": 8.15,
+            "paidIn": 0,
             "valueOut": 48,
-            "spread": -39.85
+            "spread": -48
           },
           {
             "id": "0xa7428d9823f51440c9817bbeb8ce318796960ea65e771e1e78d61cbba3595a93",
@@ -122812,9 +124562,59 @@
             "game": "alley",
             "pulls": 1,
             "usd": 8.09,
-            "paidIn": 8.09,
+            "paidIn": 0,
             "valueOut": 48,
-            "spread": -39.91
+            "spread": -48
+          },
+          {
+            "id": "0x7079dcce076f20b0e4b43f4d5a07cabcb378e6fd593d4bb654463ac6ff321dbd",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 6.25,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x750a9613b1adaf1a16d9119c151990e44150836e9078e8a75bdfba4b1858a6de",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 6.23,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x857d18447384406999ea733b81428ab03e9232c458b170d755b362e9fab47ea7",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 5.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x2f1d5bf53fb3b3a2a050373a408aa47864dd02fe9ea9da4517bc170d69c28d7a",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 5.65,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x2e7bd260be2f7a8e18a201974c4d2a6dd5381416d2f43237f59ae04d7d26862c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 5.3,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xb5cf66442b2aae3ee1ef19cac2daf14f4828cfc5b4e9691eca4d0de6129e0b58",
@@ -122822,9 +124622,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4.78,
-            "paidIn": 4.78,
+            "paidIn": 0,
             "valueOut": 15,
-            "spread": -10.22
+            "spread": -15
           },
           {
             "id": "0xfc63e79c463429deeab74e143c6f34408a45e41037ea9020cba224f790928db1",
@@ -122832,9 +124632,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4.7,
-            "paidIn": 4.7,
+            "paidIn": 0,
             "valueOut": 60,
-            "spread": -55.3
+            "spread": -60
           },
           {
             "id": "0x3e72bec227257a959c06afdeb4aaa06be87fe060789e70ca408918703271b30d",
@@ -122842,9 +124642,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4.35,
-            "paidIn": 4.35,
+            "paidIn": 0,
             "valueOut": 54,
-            "spread": -49.65
+            "spread": -54
           },
           {
             "id": "0x34ee555f57ca763fb67aa239923ac7be5f2535bdb30e3fbe0da13e0f121097f2",
@@ -122852,9 +124652,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4.15,
-            "paidIn": 4.15,
+            "paidIn": 0,
             "valueOut": 30,
-            "spread": -25.85
+            "spread": -30
           },
           {
             "id": "0x1f72e82f52135452a1f51b974877792757b71e12cd0cb5051f010c2a3a1517a7",
@@ -122862,9 +124662,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4.1,
-            "paidIn": 4.1,
+            "paidIn": 0,
             "valueOut": 33,
-            "spread": -28.9
+            "spread": -33
           },
           {
             "id": "0x0990fb0ef7b857bf93c9ee4bd4fd4407deb07c1a51c9018225bb60a2135aded7",
@@ -122872,9 +124672,29 @@
             "game": "alley",
             "pulls": 1,
             "usd": 4,
-            "paidIn": 4,
+            "paidIn": 0,
             "valueOut": 21,
-            "spread": -17
+            "spread": -21
+          },
+          {
+            "id": "0xebf9d86859409b9e249d0aa62f0c28fb31e07cb31c11e093ac5d0084da9e3956",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 3.5,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x3706dafd882bd39091bf04690b0548be74c8436d589401287fdacf10c5c3413f",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 3.11,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xccc69f853cd7c9477e30ff3ec5f033aff23ffa55e66133971b10a4b6f64e8fe7",
@@ -122882,9 +124702,9 @@
             "game": "alley",
             "pulls": 3,
             "usd": 3,
-            "paidIn": 3,
+            "paidIn": 0,
             "valueOut": 693,
-            "spread": -690
+            "spread": -693
           },
           {
             "id": "0x65a3e988b374eec10ce4420b830959cd2352508b3ae5d4bc20d137b026e11a36",
@@ -122892,9 +124712,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 2.92,
-            "paidIn": 2.92,
+            "paidIn": 0,
             "valueOut": 50,
-            "spread": -47.08
+            "spread": -50
           },
           {
             "id": "0x94d4a66f59656941ce996b14d69a9e416460805be647271b3155f22d3f9a65ac",
@@ -122902,9 +124722,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 2.5,
-            "paidIn": 2.5,
+            "paidIn": 0,
             "valueOut": 25,
-            "spread": -22.5
+            "spread": -25
           },
           {
             "id": "0xa5e4bd2b5472f8b8736ccdd011621216b8ddbd1f1863e0c5922cd5446df580bc",
@@ -122912,9 +124732,59 @@
             "game": "alley",
             "pulls": 1,
             "usd": 2.25,
-            "paidIn": 2.25,
+            "paidIn": 0,
             "valueOut": 58,
-            "spread": -55.75
+            "spread": -58
+          },
+          {
+            "id": "0xf578caba76281c78bdbb45a7a4e0376ddbbd027b01654a16eb5772dd39f4a464",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 2,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xce0f2e6a2eae552f05c5fb3964e4ad70e90a2b59e3df9f01459a491ac452410c",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 1.89,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0x76c1c4f4e7262d3de94cddeaa0a8b99658c939221379bdba60983b9102b8a347",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 1.8,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xb6f9e0d0713e6ef35be565f1d015ac1e572307ea126413d90f4ae95aa6e0b67b",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 1.7,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xf7f092d53bedbb0e24ce1ca0650a970f44d6adc5fa8969bf1ef9507297982235",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 1.1,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0xe52db62773f556b5864d162bc431b9339543feb643e7cdb168267e8db22f8ac9",
@@ -122922,9 +124792,9 @@
             "game": "alley",
             "pulls": 1,
             "usd": 0.7,
-            "paidIn": 0.7,
+            "paidIn": 0,
             "valueOut": 35,
-            "spread": -34.3
+            "spread": -35
           },
           {
             "id": "0xbf26b2a40cfcb8a9dda44bf6f350a2dc6f9e150b267a9d4ba3f21affd9de7626",
@@ -122932,9 +124802,29 @@
             "game": "alley",
             "pulls": 2,
             "usd": 0.58,
-            "paidIn": 0.58,
+            "paidIn": 0,
             "valueOut": 70,
-            "spread": -69.42
+            "spread": -70
+          },
+          {
+            "id": "0x948ef5fe1f8f8bec57f6ac173f45673a8bea553760bc974e3a7f89d0d021dbfa",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 0.55,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
+          },
+          {
+            "id": "0xd68de9d51a4890a5c41e4648e51ce6614ac6a16cca3eb625bcf0b782f04d9202",
+            "label": "Alley machine",
+            "game": "alley",
+            "pulls": 1,
+            "usd": 0.54,
+            "paidIn": 0,
+            "valueOut": 0,
+            "spread": 0
           },
           {
             "id": "0x43a38a45de5bdaf678694d8ad54756847d5f27d2da92c2aa9127a9477d40883a",
@@ -123023,16 +124913,33 @@
           "2026-11-28",
           "2026-11-29",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
         ],
         "historyUsd": [
-          968.04,
-          3199.19,
-          8995.92,
-          2593.82,
-          5136.57,
-          4900.2,
-          31.03,
+          957.14,
+          3156.68,
+          8702.09,
+          2487.25,
+          4995.13,
+          4873.23,
+          26.17,
           0,
           450,
           49475,
@@ -123080,28 +124987,45 @@
           3641.8,
           1825,
           4205.26,
-          2348.81,
-          1670.9,
-          2067.79,
+          2298.81,
+          1620.9,
+          2167.79,
           2032.15,
           6031,
           6635.22,
-          674.27,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
+          1734.11,
+          4932.29,
+          2842.81,
+          5932.26,
+          6712.17,
+          6792.84,
+          4550.95,
+          4228.98,
+          1266.1,
+          17925.7,
+          7421.89,
+          2566.05,
+          8650,
+          5404.33,
+          5522.22,
+          6629.1,
+          2774.76,
+          3360.97,
+          11517.51,
+          1396.21,
+          1000,
+          1429.72,
+          1716,
+          8600,
+          4320.8,
+          5580.84,
+          14277.12,
+          7598.3,
+          17978.4,
+          3698.14,
+          8019.04,
+          4650,
+          500
         ],
         "historyAlley": [
           0,
@@ -123158,37 +125082,71 @@
           3641.8,
           1825,
           4205.26,
-          2348.81,
-          1670.9,
-          2067.79,
+          2298.81,
+          1620.9,
+          2167.79,
           2032.15,
           6031,
           6635.22,
-          674.27,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
+          1734.11,
+          4932.29,
+          2842.81,
+          5932.26,
+          6712.17,
+          6792.84,
+          4550.95,
+          4228.98,
+          1266.1,
+          17925.7,
+          7421.89,
+          2566.05,
+          8650,
+          5404.33,
+          5522.22,
+          6629.1,
+          2774.76,
+          3360.97,
+          11517.51,
+          1396.21,
+          1000,
+          1429.72,
+          1716,
+          8600,
+          4320.8,
+          5580.84,
+          14277.12,
+          7598.3,
+          17978.4,
+          3698.14,
+          8019.04,
+          4650,
+          500
         ],
         "historyClaw": [
-          968.04,
-          3199.19,
-          8995.92,
-          2593.82,
-          5136.57,
-          4900.2,
-          31.03,
+          957.14,
+          3156.68,
+          8702.09,
+          2487.25,
+          4995.13,
+          4873.23,
+          26.17,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0,
@@ -123270,7 +125228,7 @@
           0,
           361,
           44034,
-          141141,
+          81024,
           107861,
           159392,
           218181,
@@ -123321,6 +125279,23 @@
           6511,
           7056,
           684,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0,
