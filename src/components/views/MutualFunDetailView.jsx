@@ -76,7 +76,7 @@ export default function MutualFunDetailView({ data }) {
   const project = data?.projects?.mutualfun;
   if (!project) return <SkeletonCard rows={4} />;
 
-  const { config = {}, market = {}, tiers = [], activation = {}, ownership = {}, revenue = {}, funds = [], seats = {}, dailySnapshots = [] } = project;
+  const { config = {}, market = {}, tiers = [], activation = {}, ownership = {}, revenue = {}, funds = [], seats = {}, dailySnapshots = [], meeting = null } = project;
   const formatCurrency = compactUsd;
   const formatNumber = compactNum;
 
@@ -437,6 +437,19 @@ export default function MutualFunDetailView({ data }) {
           </KpiStrip>
         </Card>
 
+        {meeting ? (
+          <Card
+            eyebrow="January Shareholder Meeting"
+            sub={`The roll closed ${meeting.recordAt ? new Date(meeting.recordAt).toUTCString().replace(' GMT', ' UTC') : '2026-12-18 20:00 UTC'}. Meeting week ${meeting.meetingStart || '2027-01-15'} to ${meeting.meetingEnd || '2027-01-22'}. Each fund votes continue or close. A close needs two-thirds of the snapshot weight and at least 25 seats.`}
+          >
+            <KpiStrip>
+              <Stat label="Eligible seats" value={formatNumber(meeting.seats || 0)} note="Enrolled before the record date and still enrolled" />
+              <Stat label="Eligible weight" value={formatNumber(meeting.weight || 0)} />
+              <Stat label="Close bar" value="2/3" note={`and ${meeting.closeMinSeats || 25} seats`} />
+            </KpiStrip>
+          </Card>
+        ) : null}
+
         <TierFlowSection
           tiers={tiers}
           tierStats={tierStats}
@@ -526,7 +539,8 @@ export default function MutualFunDetailView({ data }) {
         <p><strong className="text-ink">Yield &amp; ROI:</strong> Cost is the OpenSea floor plus the Front-End Load at the $TMF spot. A posted dividend is split across enrolled Seats by class weight, then annualized over the selected run rate. The five fund cards are the desk&apos;s last ETH mark, not a yield.</p>
         <p><strong className="text-ink">Activation:</strong> Enrolled Seats are the live set. A transfer ends enrollment and the next holder pays the load again. A corner office is a merge into the next class. Act, Up, and Deact on the tier cards are those events, split by the day they were logged.</p>
         <p><strong className="text-ink">Burn:</strong> Half of every Front-End Load is $TMF sent to the Chairman&apos;s Estate. The percent is that burn over the prospectus supply of 1,604,401,000. Equivalent units are Seats retired by a merger. The collection cannot mint a replacement. The burn line is that cumulative load, not unminted supply.</p>
-        <p><strong className="text-ink">Liquidity:</strong> The Open Market posts 401,000 $TMF a Seat. Random is +8%, specific is +16%, and a hand-in is −8%. No ETH is charged. Holder counts come from the wallet index once its fold covers this collection. Circulating seats are minted seats minus mergers minus seats sitting in the Open Market.</p>
+        <p><strong className="text-ink">Liquidity:</strong> The Open Market posts 401,000 $TMF a Seat. Random is +8%, specific is +16%, and a hand-in is −8%. No ETH is charged. Holder counts come from the wallet index once its fold covers this collection, and from a chain walk when that fold is not ready. Circulating seats are minted seats minus mergers minus seats sitting in the Open Market.</p>
+        <p><strong className="text-ink">January meeting:</strong> The Shareholder Meeting roll closed 2026-12-18 20:00 UTC. A seat is eligible only if its current enrollment started on or before that cutoff. A transfer ends enrollment, so a later re-enroll does not vote. Each fund votes continue or close. A close needs two-thirds of that snapshot weight and at least 25 seats. The meeting week is 15–22 January 2027.</p>
       </MethodologyCard>
     </div>
   );

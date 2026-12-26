@@ -42,7 +42,13 @@ export function clockInWindow(book, timeframe = '30d', now = new Date()) {
   const rows = (start
     ? history.filter((row) => row?.date && row.date >= start)
     : history.slice()
-  ).slice().sort((a, b) => (b.round || 0) - (a.round || 0));
+  ).slice().sort((a, b) => {
+    const date = String(b.date || '').localeCompare(String(a.date || ''));
+    if (date) return date;
+    const block = (Number(b.block) || 0) - (Number(a.block) || 0);
+    if (block) return block;
+    return (b.round || 0) - (a.round || 0);
+  });
   const potEth = rows.reduce((sum, row) => sum + (Number(row.potEth) || 0), 0);
   const summed = rows.reduce((sum, row) => sum + (Number(row.unit) || 0), 0);
   const anyUnit = rows.some((row) => Number(row.unit) > 0);

@@ -103,7 +103,10 @@ export function ClockInDistributions({ book, tiers, activation, ethPriceUsd, for
         eth: pay.eth,
       };
     });
-  const selected = rows.find((row) => row.round === round) || null;
+  const rowKey = (row) => row?.id || `${row?.generation || ''}:${row?.round}`;
+  const roundLabel = (row) => (row?.generation === '4.0' ? `Round ${row.round} · 4.0` : `Round ${row?.round}`);
+  const selected = rows.find((row) => rowKey(row) === round) || null;
+  const menu = Array.isArray(book?.menu) ? book.menu.map((row) => row.symbol).filter(Boolean) : [];
 
   return (
     <Card
@@ -117,9 +120,13 @@ export function ClockInDistributions({ book, tiers, activation, ethPriceUsd, for
       ) : null}
     >
       {!ready ? (
-        <p className="text-[13px] text-muted">The round book is not in this ledger yet. The next sync reads it from Broker Clock In 3.0.</p>
+        <p className="text-[13px] text-muted">The round book is not in this ledger yet. The next sync reads it from Broker Clock In 4.0, and keeps the finished 3.0 rounds.</p>
       ) : (
         <div className="space-y-4">
+          {menu.length ? (
+            <p className="text-[12px] text-muted">Live menu: {menu.join(', ')}. Brokers pick up to three of these, including ANT and native ETH.</p>
+          ) : null}
+
           <div className="divide-y divide-line">
             {seats.map((seat) => (
               <div key={seat.id} className="flex items-baseline justify-between gap-4 py-2.5">
@@ -144,12 +151,12 @@ export function ClockInDistributions({ book, tiers, activation, ethPriceUsd, for
               <div className="flex gap-3 overflow-x-auto pb-2">
                 {rows.map((row) => {
                   const usd = (Number(row.potEth) || 0) * px;
-                  const on = round === row.round;
+                  const on = round === rowKey(row);
                   return (
                     <button
-                      key={row.round}
+                      key={rowKey(row)}
                       type="button"
-                      onClick={() => setRound(on ? null : row.round)}
+                      onClick={() => setRound(on ? null : rowKey(row))}
                       className={`flex w-36 shrink-0 flex-col rounded-xl border bg-panel p-2.5 text-left transition-all ${on ? 'border-accent/60' : 'border-line hover:border-accent/40'}`}
                     >
                       <div className="relative flex h-24 w-full flex-col items-center justify-center rounded-lg bg-bg">
@@ -157,7 +164,7 @@ export function ClockInDistributions({ book, tiers, activation, ethPriceUsd, for
                         <span className="num text-lg text-accent">{formatCurrency(usd)}</span>
                         <span className="text-[10px] text-faint">{formatEth(row.potEth)}</span>
                       </div>
-                      <p className="mt-2 min-h-8 text-xs font-bold text-ink">{`Round ${row.round}`}</p>
+                      <p className="mt-2 min-h-8 text-xs font-bold text-ink">{roundLabel(row)}</p>
                       <p className="mt-1 truncate text-[10px] text-faint">{`${compactNum(row.recipients || 0)} brokers`}</p>
                       <div className="mt-2 flex w-full items-start justify-between gap-2 text-[10px]">
                         <span className="text-muted">Largest</span>
@@ -174,7 +181,7 @@ export function ClockInDistributions({ book, tiers, activation, ethPriceUsd, for
 
           {selected ? (
             <div className="rounded-xl border border-[#1e2228] bg-[#08090b] p-3">
-              <p className="text-[13px] text-ink">Round {selected.round} · {shortDate(selected.date)} · {compactNum(selected.recipients || 0)} brokers · {formatCurrency((Number(selected.potEth) || 0) * px)}</p>
+              <p className="text-[13px] text-ink">{roundLabel(selected)} · {shortDate(selected.date)} · {compactNum(selected.recipients || 0)} brokers · {formatCurrency((Number(selected.potEth) || 0) * px)}</p>
               <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-muted">
                 {(selected.assets || []).map((asset) => (
                   <span key={asset.symbol}>
@@ -244,11 +251,11 @@ export function ClockInDistributions({ book, tiers, activation, ethPriceUsd, for
                     <tbody>
                       {rows.map((row) => (
                         <tr
-                          key={row.round}
+                          key={rowKey(row)}
                           className="cursor-pointer border-b border-line/70 hover:bg-white/[0.03]"
-                          onClick={() => setRound(round === row.round ? null : row.round)}
+                          onClick={() => setRound(round === rowKey(row) ? null : rowKey(row))}
                         >
-                          <td className="px-5 py-2.5 text-ink">#{row.round}</td>
+                          <td className="px-5 py-2.5 text-ink">{row.generation === '4.0' ? `#${row.round} · 4.0` : `#${row.round}`}</td>
                           <td className="px-3 py-2.5 text-muted">{row.date || '—'}</td>
                           <td className="px-3 py-2.5 text-right text-ink">{formatCurrency((Number(row.potEth) || 0) * px)}</td>
                           <td className="px-3 py-2.5 text-right text-muted">{compactNum(row.recipients || 0)}</td>

@@ -21,8 +21,10 @@ import {
   BOOKS_APP,
   formatBooksPhase,
   formatDuration,
+  formatLaunchMode,
   formatProgress,
   loadTraderBooks,
+  stockRaiseBooks,
 } from '../../lib/traderBooks';
 import {
   EmptyChart,
@@ -431,12 +433,16 @@ export default function MancerDetailView({ data, activeTab }) {
         </Card>
         <Card flush eyebrow="Live board" sub="Raising, graduated, and trading books from the Mancer indexer. Progress is raise → graduation mcap.">
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[720px] text-left">
+            <table className="w-full min-w-[860px] text-left">
               <thead>
                 <tr className="eyebrow border-b border-line text-faint">
                   <th className="px-5 py-3 font-normal">Book</th>
                   <th className="px-3 py-3 font-normal">Phase</th>
+                  <th className="px-3 py-3 font-normal">Sale</th>
                   <th className="px-3 py-3 font-normal">Quote</th>
+                  <th className="px-3 py-3 font-normal">Settle</th>
+                  <th className="px-3 py-3 font-normal">Launch</th>
+                  {stockRaiseBooks(booksBoard) ? <th className="px-3 py-3 font-normal">Stock raise</th> : null}
                   <th className="px-3 py-3 font-normal">Raised</th>
                   <th className="px-3 py-3 font-normal">Progress</th>
                   <th className="px-3 py-3 font-normal">Close est.</th>
@@ -453,7 +459,17 @@ export default function MancerDetailView({ data, activeTab }) {
                       <div className="font-mono text-[11px] text-faint">{row.symbol}</div>
                     </td>
                     <td className="px-3 py-3 text-[13px] text-ink">{formatBooksPhase(row.phase)}</td>
+                    <td className="px-3 py-3 font-mono text-[12px] text-muted">{row.saleVersion || row.pad || '—'}</td>
                     <td className="px-3 py-3 font-mono text-[12px] text-muted">{row.quoteSymbol}</td>
+                    <td className="px-3 py-3 font-mono text-[12px] text-muted">{row.settleSymbol || '—'}</td>
+                    <td className="px-3 py-3 text-[12px] text-muted">{formatLaunchMode(row.launchMode)}</td>
+                    {stockRaiseBooks(booksBoard) ? (
+                      <td className="px-3 py-3 font-mono text-[12px] text-muted">
+                        {['WETH', 'ETH', 'USDG', 'STONKBROKER', 'MANCER', 'HOOKR'].includes(String(row.quoteSymbol || '').toUpperCase())
+                          ? '—'
+                          : (row.quoteSymbol || '—')}
+                      </td>
+                    ) : null}
                     <td className="num px-3 py-3 text-[13px] text-ink">
                       {row.raisedUsd > 0 ? formatCurrency(row.raisedUsd) : '—'}
                     </td>
@@ -469,7 +485,7 @@ export default function MancerDetailView({ data, activeTab }) {
                   </tr>
                 )) : (
                   <tr>
-                    <td colSpan={7} className="px-5 py-6 text-[13px] text-muted">
+                    <td colSpan={stockRaiseBooks(booksBoard) ? 11 : 10} className="px-5 py-6 text-[13px] text-muted">
                       {books ? 'No books in this window yet.' : 'Loading Books…'}
                     </td>
                   </tr>

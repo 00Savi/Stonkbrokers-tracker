@@ -64,6 +64,11 @@ function boardRow(book, ethUsd) {
     symbol: book.symbol || '—',
     phase: book.phase || '—',
     quoteSymbol: quote.symbol || (quote.isWeth ? 'WETH' : '—'),
+    pad: book.pad || null,
+    saleVersion: book.pad || book.deployment?.label || null,
+    settleSymbol: book.settleAsset?.symbol || (book.settleAsset?.isWeth ? 'WETH' : null),
+    launchMode: book.launchMode || null,
+    raiseTaxBps: raise.taxBpsNow != null ? num(raise.taxBpsNow) : null,
     creator: book.creator,
     creatorVerified: !!book.creatorVerified,
     progressBps: raise.progressBps != null ? num(raise.progressBps) : null,
@@ -159,7 +164,7 @@ export function summarizeBooksList(listPayload, statsPayload, { details = [] } =
 /** Live fetch used by the Mancer Books tab. */
 export async function loadTraderBooks({ signal, withDetails = true } = {}) {
   const [list, stats] = await Promise.all([
-    fetchBooksJson('/v1/books?limit=40', { signal }),
+    fetchBooksJson('/v1/books?limit=100', { signal }),
     fetchBooksJson('/v1/books/stats', { signal }),
   ]);
   let details = [];
@@ -187,6 +192,24 @@ export function formatBooksPhase(phase) {
 export function formatProgress(bps) {
   if (bps == null || !Number.isFinite(Number(bps))) return '—';
   return `${(Number(bps) / 100).toFixed(0)}%`;
+}
+
+const HOUSE_QUOTES = new Set(['WETH', 'ETH', 'USDG', 'STONKBROKER', 'MANCER', 'HOOKR']);
+
+/** A stock-raise column only belongs on the board when a live book raises in a stock. */
+export function stockRaiseBooks(board) {
+  return (board || []).some((row) => {
+    const phase = String(row?.phase || '');
+    if (!['raising', 'graduated', 'trading', 'waiting'].includes(phase)) return false;
+    const quote = String(row?.quoteSymbol || '').toUpperCase();
+    return quote && quote !== '—' && !HOUSE_QUOTES.has(quote);
+  });
+}
+
+export function formatLaunchMode(mode) {
+  const raw = String(mode || '').trim();
+  if (!raw) return '—';
+  return raw.replace(/-/g, ' ');
 }
 
 export function formatDuration(secs) {

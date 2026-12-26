@@ -154,7 +154,7 @@ export default function InternDetailView({ data, activeTab }) {
             <div className="mb-5 flex flex-wrap items-start gap-2 text-[13px] leading-relaxed text-muted">
               <Tag tone="plain">desks live</Tag>
               <p className="min-w-0 flex-1">
-                Intern Clock In 3.0 and Intern Exchange (desks) are live. Names and V2 lending stay empty until those desks deploy.
+                Intern Clock In 4.0 and Intern Exchange (desks) are live. Names and V2 lending stay empty until those desks deploy.
               </p>
             </div>
           ) : null}
@@ -318,7 +318,7 @@ export default function InternDetailView({ data, activeTab }) {
 
       <ShareSection id="yield" className="scroll-mt-32 space-y-4">
         <p className="max-w-3xl text-[13px] leading-relaxed text-muted">
-          Intern Clock In 3.0 payouts. Base pay from the parent broker is a separate slice and is not this chart.
+          Intern Clock In 4.0 payouts. Base pay from the parent broker is a separate slice and is not this chart.
         </p>
         <YieldHistorySwitch
           labels={histLabels}
@@ -457,11 +457,11 @@ export default function InternDetailView({ data, activeTab }) {
       <MethodologyCard>
         <p><strong className="text-ink">What this is:</strong> Interns by StonkBrokers is the companion NFT to StonkBrokers, not a second broker seat. Paper at <a className="text-mark-sky underline" href={INTERNS_DOCS} target="_blank" rel="noreferrer">stonkbrokers.cash/docs/interns</a>. Holding an intern is not equity and is not a guaranteed share of revenue.</p>
         <p><strong className="text-ink">Mint:</strong> Only an activated parent broker can release its intern(s). A dormant sweep puts all 8,888 into parent TBAs on mint open; they cannot move until released.</p>
-        <p><strong className="text-ink">Yield &amp; ROI:</strong> Intern Clock In 3.0 (0xf90a…bc059) is the intern yield pot. Weight is job-title slice × intern activation tier (same 1.00 / 1.25 / 1.60 / 2.00 / 3.33 multipliers as brokers). CoC is intern Clock In ÷ (intern floor USD + activation $STONKBROKER at spot). {yieldBasisText(project)} Parent-broker Clock In that is delegated as base pay is a separate cashflow and is not added into intern CoC.</p>
+        <p><strong className="text-ink">Yield &amp; ROI:</strong> Intern Clock In 4.0 (0x2704…54fe) is the intern yield pot. The trailing sample also counts inflows that landed on the retired 3.0 engine. Weight is job-title slice × intern activation tier (same 1.00 / 1.25 / 1.60 / 2.00 / 3.33 multipliers as brokers). CoC is intern Clock In ÷ (intern floor USD + activation $STONKBROKER at spot). {yieldBasisText(project)} Parent-broker Clock In that is delegated as base pay is a separate cashflow and is not added into intern CoC.</p>
         <p><strong className="text-ink">Intern desks:</strong> Intern Exchange (0xDea3…f518) is the intern AMM. A 9.99% protocol fee on the curve splits 66% desk / 25% Intern Clock In / 9% treasury. The Exchange tile is that gross fee; the 25% engine share is already in intern CoC via Clock In inflows and is not counted twice. Names and V2 lending stay blank until those desks deploy.</p>
         <p><strong className="text-ink">Ownership:</strong> Circulating live interns are released supply minus Intern Exchange / AMM vault inventory. Dormant tokens in parent TBAs are not circulating. Wallets per 100 NFTs is unique intern wallets (vault and burn excluded) divided by that circulating number, times 100. Chain onboard is unique EOAs whose first intern buy or mint was one of their first 10 txs ($STONKBROKER token buys stay on StonkBrokers).</p>
         <p><strong className="text-ink">Burn:</strong> Interns and StonkBrokers do not share an activation manager. Interns use 0x668e…4b37; brokers use 0xacd5…f664. Both burn the same $STONKBROKER token (0xe934…abf50). Half of each intern fee is destroyed; that intern total is a subset of token-wide supply burn. Token-supply charts stay on the parent StonkBrokers burn page. Interns are not a second ERC-20.</p>
-        <p><strong className="text-ink">Turning the page on:</strong> Collection, activation, Intern Clock In 3.0, and Intern Exchange are live in fetcher.cjs. Names and lending stay blank until those desks deploy.</p>
+        <p><strong className="text-ink">Turning the page on:</strong> Collection, activation, Intern Clock In 4.0, and Intern Exchange are live in fetcher.cjs. Names and lending stay blank until those desks deploy.</p>
       </MethodologyCard>
     </div>
   );

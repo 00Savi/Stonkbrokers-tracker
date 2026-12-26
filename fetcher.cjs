@@ -446,6 +446,7 @@ function applyClockIn(revenueBreakdown, book) {
   if (!book || !(book.rounds > 0)) return;
   revenueBreakdown.clockIn = {
     engine: book.engine,
+    retiredEngine: book.retiredEngine || "",
     site: book.site,
     rounds: book.rounds,
     ethDistributed: book.ethDistributed,
@@ -455,6 +456,7 @@ function applyClockIn(revenueBreakdown, book) {
     minDropEth: book.minDropEth,
     currentRound: book.currentRound,
     assets: book.assets || [],
+    menu: book.menu || [],
     history: book.history || [],
     recent: book.recent || [],
   };
@@ -554,8 +556,10 @@ const yieldDays = require("./lib/yieldDays.cjs");
 const vaultFlow = require("./lib/vaultFlow.cjs");
 const { fetchSmartLps, fromGgIndex, USDG } = require("./lib/smartLp.cjs");
 const { fetchPairTokens } = require("./lib/pairTokens.cjs");
-const { fetchClockIn } = require("./lib/clockIn.cjs");
+const { fetchClockIn, INTERN_ENGINE, INTERN_ENGINE_V3 } = require("./lib/clockIn.cjs");
 const { fetchMutualFun } = require("./lib/mutualFun.cjs");
+const { countNftHolders, countTokenHolders } = require("./lib/holders.cjs");
+const { fetchMoodCollector } = require("./lib/moodsCollector.cjs");
 const dates = require("./lib/dates.cjs");
 const { fetchNight } = require("./lib/night.cjs");
 const priceDays = require("./lib/priceDays.cjs");
@@ -623,6 +627,7 @@ const TOKEN_TICKERS = {
 };
 
 const WETH = "0x0bd7d308f8e1639fab988df18a8011f41eacad73";
+const ANT = "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373";
 const LP_LOCKER = "0xa6bff814fc8ee3e1f134c767d384d0d9d94147c8";
 const LAUNCH_FEE_ROUTER = "0x74f161cfd4035be8f1606e6604a34548c89447a5";
 const LAUNCHER_FACTORY = "0x80a77001456bc986083678f9a112b1ec2aa07281";
@@ -765,10 +770,9 @@ const PROJECTS = {
     underConstruction: false,
     teamWallets: 3,
     streams: {
-      // Clock In 3.0 (ClockInEngineV3). v2 DirectedClockInBooster is retired
-      // and stays in PROTOCOL_CONTRACTS so leftover token hops to the T4
-      // oracle still count.
-      amm: "0xf4129019d8838f2555bdc8ecb3024a02145dbc58".toLowerCase(),
+      // Clock In 4.0 (ClockInEngineV4) since 2026-12-17. 3.0 and v2 stay in
+      // PROTOCOL_CONTRACTS so leftover token hops to the T4 oracle still count.
+      amm: "0x8041d6dd2d487b72d1d038d9cbefe7f05f19d921".toLowerCase(),
       securityBox: "0x55642a3f10f1af5145d3d59021b1d6b03bb8692c".toLowerCase(),
       // Launch Fee Router (Stonk Launcher). Smart Launch bonding tax is
       // counted separately via Clock In Card — see fetchLaunchpadRevenue.
@@ -949,16 +953,18 @@ const PROJECTS = {
     ],
   },
   // Interns by StonkBrokers. Collection + activation live 2026-09-19.
-  // Intern Clock In 3.0 (2026-09-22) is the intern yield pot. InternExchange
-  // is the intern AMM ("desks"); names / lending stay empty.
-  // internEngineCa is the intern title engine, not Clock In — do not overwrite.
+  // Intern Clock In 4.0 (2026-12-17) is the intern yield pot. 3.0 stays on
+  // clockInRetiredCa so the trailing week still counts inflows that landed
+  // before the switch. InternExchange is the intern AMM ("desks"); names /
+  // lending stay empty. internEngineCa is the intern title engine, not Clock In.
   interns: {
     genesisBlock: 66628699,
     tokenCa: "0xe934e36a439c94017b64a3fece66af12099abf50".toLowerCase(),
     nftCa: "0xfc4b0c4f464dc3037cf013934648a8a726d565a5".toLowerCase(),
     activationCa: "0x668ea9e44e0ceb5b203067873e0b9bcdf2214b37".toLowerCase(),
     ammCa: "0xdea32d8aee85b41a0f320ff823e4625aab01f518".toLowerCase(),
-    clockInCa: "0xf90a384936af8e6fd1c6c0f9ca804da5395bc059".toLowerCase(),
+    clockInCa: "0x270479b1ff0ed3cb9e521597fbb2d51f51eb54fe".toLowerCase(),
+    clockInRetiredCa: "0xf90a384936af8e6fd1c6c0f9ca804da5395bc059".toLowerCase(),
     internEngineCa: "0xf58f19be7c3ab385500862dc2391f42b6596f978".toLowerCase(),
     internExchangeCa: "0xdea32d8aee85b41a0f320ff823e4625aab01f518".toLowerCase(),
     namesCa: "",
@@ -1151,12 +1157,13 @@ const NIGHTSHADES_FACTIONS = {
 };
 
 // Oracle AMM sample: protocol contracts that fund Clock In / the T4 TBA.
-// v3 is live (2026-09-21). v2 stays so leftover hops still count. The Safety
-// Deposit Clock In router (0x55642a3f) is deliberately absent — its outbound
-// STONK/stock is broker claim rounds from locker fees already booked on the
-// box series. Sampling those as AMM and scaling by network weight would
+// v4 is live (2026-12-17). v3 and v2 stay so leftover hops still count. The
+// Safety Deposit Clock In router (0x55642a3f) is deliberately absent — its
+// outbound STONK/stock is broker claim rounds from locker fees already booked
+// on the box series. Sampling those as AMM and scaling by network weight would
 // double-count locker Clock-In as swap rev.
 const PROTOCOL_CONTRACTS = [
+  "0x8041d6dd2d487b72d1d038d9cbefe7f05f19d921",
   "0xf4129019d8838f2555bdc8ecb3024a02145dbc58",
   "0x1f12fe622c11947f93f53d63f68f7f46b6d081c9",
   "0xeca5726dae1e53365c37ffc02369d947a91d71f9"
@@ -1909,6 +1916,15 @@ async function getOwnershipStats(conf, equivBurnt, previousData) {
       throw e;
     }
   }
+  if (conf.nftCa && conf.ticker === "STOKED" && (rawNftHolders == null || nftHoldersCarried)) {
+    try {
+      rawNftHolders = await countNftHolders(rpc, conf.nftCa);
+      nftHoldersCarried = false;
+      console.log(`  moods NFT holders from the chain: ${rawNftHolders}`);
+    } catch (e) {
+      console.warn(`[warn] moods NFT holders from the chain: ${e.message}`);
+    }
+  }
   // The AMM vault is a holder in the index fold, but those NFTs are not
   // circulating. Concentration is wallets ÷ (maxSupply − vault), so the
   // vault itself must not sit in the numerator. A carried count is already
@@ -1917,8 +1933,10 @@ async function getOwnershipStats(conf, equivBurnt, previousData) {
   const trueUniqueNftHolders = rawNftHolders;
 
   let rawStonkHolders;
+  let tokenHoldersFromIndex = false;
   try {
     rawStonkHolders = await fetchTokenHoldersSafe(conf.tokenCa);
+    tokenHoldersFromIndex = true;
   } catch (e) {
     const prevHolders = Number(previousData?.ownership?.stonkHolders || previousData?.ownership?.tokenHolders);
     const msg = String(e.message);
@@ -1930,6 +1948,14 @@ async function getOwnershipStats(conf, equivBurnt, previousData) {
       rawStonkHolders = null;
     } else {
       throw e;
+    }
+  }
+  if (!tokenHoldersFromIndex && conf.tokenCa && conf.ticker === "STOKED") {
+    try {
+      rawStonkHolders = await countTokenHolders(rpc, conf.tokenCa, conf.genesisBlock || 1);
+      console.log(`  moods token holders from the chain: ${rawStonkHolders}`);
+    } catch (e) {
+      console.warn(`[warn] moods token holders from the chain: ${e.message}`);
     }
   }
   const trueUniqueStonkHolders = rawStonkHolders == null
@@ -2055,6 +2081,14 @@ async function attachMutualOwnership(conf, built, prev) {
     nftHolders = ammVaultNfts > 0 ? Math.max(0, raw - 1) : raw;
   } catch (e) {
     console.warn(`[warn] mutual fun NFT holders: ${e.message}`);
+    try {
+      const minted = Number(built.seats?.minted) || 0;
+      const raw = await countNftHolders(rpc, conf.nftCa, minted > 1 ? { fromId: 1, toId: minted - 1 } : {});
+      nftHolders = ammVaultNfts > 0 ? Math.max(0, raw - 1) : raw;
+      console.log(`  mutual fun NFT holders from the chain: ${nftHolders}`);
+    } catch (chainErr) {
+      console.warn(`[warn] mutual fun NFT holders from the chain: ${chainErr.message}`);
+    }
   }
 
   let tokenHolders = prevOwn.tokenHolders ?? prevOwn.stonkHolders ?? null;
@@ -2062,6 +2096,12 @@ async function attachMutualOwnership(conf, built, prev) {
     tokenHolders = await fetchTokenHoldersSafe(conf.tokenCa);
   } catch (e) {
     console.warn(`[warn] mutual fun token holders: ${e.message}`);
+    try {
+      tokenHolders = await countTokenHolders(rpc, conf.tokenCa, conf.genesisBlock || 1);
+      console.log(`  mutual fun token holders from the chain: ${tokenHolders}`);
+    } catch (chainErr) {
+      console.warn(`[warn] mutual fun token holders from the chain: ${chainErr.message}`);
+    }
   }
 
   const minted = Number(built.seats?.minted) || 0;
@@ -4079,9 +4119,12 @@ async function getGlobalYield(projectKey, conf, sevenDaysAgo, activationStats, m
           }
       }
   } else if (conf.yieldMode === "intern_clockin") {
-      const clockIn = (conf.clockInCa || "").toLowerCase();
+      const clockInEngines = [...new Set([
+        (conf.clockInCa || INTERN_ENGINE || "").toLowerCase(),
+        (conf.clockInRetiredCa || INTERN_ENGINE_V3 || "").toLowerCase(),
+      ].filter(Boolean))];
       const exchange = (conf.internExchangeCa || conf.ammCa || "").toLowerCase();
-      if (!clockIn && !exchange) {
+      if (!clockInEngines.length && !exchange) {
         console.log("  intern Clock In / Exchange CAs empty; yield left at zero");
       } else {
         const fromBlock = blockTime.blockAt(sevenDaysAgo);
@@ -4097,54 +4140,61 @@ async function getGlobalYield(projectKey, conf, sevenDaysAgo, activationStats, m
           return tokenPrices[t] || 0;
         };
 
-        // Intern CoC = inflows to Intern Clock In 3.0 (ETH + ERC-20). The
-        // 25% InternExchange engine share already lands here, so it is not
-        // added a second time from FeeRouted. Parent DependentDelivered is
-        // intern base pay and is not this pot.
-        if (clockIn) {
+        // Intern CoC = inflows to Intern Clock In 4.0 and, inside the same
+        // window, the retired 3.0 engine (ETH + ERC-20). A hop from one
+        // engine to the other is not new yield. The 25% InternExchange
+        // engine share already lands here, so it is not added a second time
+        // from FeeRouted. Parent DependentDelivered is intern base pay and
+        // is not this pot.
+        if (clockInEngines.length) {
+          const engineSet = new Set(clockInEngines);
           try {
-            const tokens = [...new Set([WETH, USDG, ...Object.keys(TOKEN_TICKERS)].map((a) => a.toLowerCase()))]
+            const tokens = [...new Set([WETH, USDG, ANT, ...Object.keys(TOKEN_TICKERS)].map((a) => a.toLowerCase()))]
               .filter((t) => internPriceOf(t) > 0);
-            const logs = await erc20Transfers(rpc, {
-              tokens,
-              to: clockIn,
-              fromBlock,
-              toBlock,
-              label: "intern-clockin",
-              blockTime,
-            });
             let n = 0;
             let usd = 0;
-            for (const log of logs) {
-              const price = internPriceOf(log.token);
-              if (!(price > 0) || !(log.amount > 0)) continue;
-              if ((log.from || "") === clockIn) continue;
-              const usdVal = log.amount * price;
-              creditSample(usdVal, log.timeStamp, { amm: true });
-              n++;
-              usd += usdVal;
+            for (const clockIn of clockInEngines) {
+              const logs = await erc20Transfers(rpc, {
+                tokens,
+                to: clockIn,
+                fromBlock,
+                toBlock,
+                label: "intern-clockin",
+                blockTime,
+              });
+              for (const log of logs) {
+                const price = internPriceOf(log.token);
+                if (!(price > 0) || !(log.amount > 0)) continue;
+                if (engineSet.has((log.from || "").toLowerCase())) continue;
+                const usdVal = log.amount * price;
+                creditSample(usdVal, log.timeStamp, { amm: true });
+                n++;
+                usd += usdVal;
+              }
             }
             console.log(`  intern Clock In token inflows: ${n} transfers, $${usd.toFixed(2)}`);
           } catch (e) {
             truncatedWalks.push(`intern clockin logs: ${e.message || e}`);
           }
 
-          try {
-            await walkPagesBackTo(
-              (page) => `${EXPLORER_API}?chain_id=${CHAIN_ID}&module=account&action=txlistinternal&address=${clockIn}&page=${page}&offset=1000&sort=desc${BLOCKSCOUT_KEY ? `&apikey=${BLOCKSCOUT_KEY}` : ""}`,
-              sevenDaysAgo,
-              (tx, ts) => {
-                const fromAddr = (tx.from || "").toLowerCase();
-                const toAddr = (tx.to || "").toLowerCase();
-                if (toAddr !== clockIn) return;
-                if (fromAddr === WETH || fromAddr === clockIn) return;
-                const eth = Number(tx.value || 0) / 1e18;
-                if (!(eth > 0)) return;
-                creditSample(eth * (marketData.ethPriceUsd || 0), ts, { amm: true });
-              },
-            );
-          } catch (e) {
-            console.warn(`[warn] intern Clock In native ETH: ${e.message || e}`);
+          for (const clockIn of clockInEngines) {
+            try {
+              await walkPagesBackTo(
+                (page) => `${EXPLORER_API}?chain_id=${CHAIN_ID}&module=account&action=txlistinternal&address=${clockIn}&page=${page}&offset=1000&sort=desc${BLOCKSCOUT_KEY ? `&apikey=${BLOCKSCOUT_KEY}` : ""}`,
+                sevenDaysAgo,
+                (tx, ts) => {
+                  const fromAddr = (tx.from || "").toLowerCase();
+                  const toAddr = (tx.to || "").toLowerCase();
+                  if (toAddr !== clockIn) return;
+                  if (fromAddr === WETH || engineSet.has(fromAddr)) return;
+                  const eth = Number(tx.value || 0) / 1e18;
+                  if (!(eth > 0)) return;
+                  creditSample(eth * (marketData.ethPriceUsd || 0), ts, { amm: true });
+                },
+              );
+            } catch (e) {
+              console.warn(`[warn] intern Clock In native ETH: ${e.message || e}`);
+            }
           }
         }
 
@@ -4920,6 +4970,15 @@ async function run() {
       const ownershipStats = await getOwnershipStats(conf, activationStats.dualBurn?.equivalentBrokersBurnt, prevProjData);
       if (projectKey === "interns") await attachInternOwnership(conf, ownershipStats);
       ownershipStats.burnHistory = await fetchBurnHistory(projectKey, prevProjData?.ownership?.burnHistory);
+      let moodsCollector = prevProjData?.collector || null;
+      if (projectKey === "moods") {
+        try {
+          moodsCollector = await fetchMoodCollector({ supply: conf.maxSupply || 3333 });
+          console.log(`  moods collector: ${moodsCollector.frozen} frozen, ${moodsCollector.stone} stone`);
+        } catch (e) {
+          console.warn(`[warn] moods collector: ${e.message}`);
+        }
+      }
 
       let ledger = null;
       if (conf.vaultLedger) {
@@ -5352,6 +5411,7 @@ async function run() {
         lockedLp: lockedLpData,
         ledger: ledger,
         ...(projectKey === "cardwall" ? { gacha, rain } : {}),
+        ...(projectKey === "moods" && moodsCollector ? { collector: moodsCollector } : {}),
         underConstruction: projectKey === "interns"
           ? !internContractsReady(conf)
           : projectKey === "moods"

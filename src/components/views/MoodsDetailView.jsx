@@ -248,7 +248,7 @@ export default function MoodsDetailView({ data, activeTab }) {
   if (!project) return <SkeletonCard rows={4} />;
   if (project.underConstruction || !tokenCa) return <PreAnvilPanel />;
 
-  const { config = {}, market = {}, tiers = [], activation = {}, ownership = {}, dailySnapshots = [] } = project;
+  const { config = {}, market = {}, tiers = [], activation = {}, ownership = {}, dailySnapshots = [], collector = null } = project;
   const lockedLp = lockedLpSnap?.pools?.length ? lockedLpSnap : liveLp;
 
   const formatCurrency = compactUsd;
@@ -670,6 +670,23 @@ export default function MoodsDetailView({ data, activeTab }) {
             <Stat label="AMM vault" value={formatNumber(ownership.ammVaultNfts || 0)} />
             <Stat label="Activated wallets" value={activation.activeHolders == null ? '—' : formatNumber(activation.activeHolders)} />
           </KpiStrip>
+          <KpiStrip className="mt-6">
+            <Stat
+              label="Frozen"
+              value={collector?.frozen == null ? '—' : formatNumber(collector.frozen)}
+              note="100k $STOKED locks the look"
+            />
+            <Stat
+              label="Stone"
+              value={collector?.stone == null ? '—' : formatNumber(collector.stone)}
+              note="1M $STOKED burned, one per expression"
+            />
+            <Stat
+              label="Drifting"
+              value={collector?.drifting == null ? '—' : formatNumber(collector.drifting)}
+              note="Metadata State"
+            />
+          </KpiStrip>
         </Card>
         <OwnershipHistoryPanels
           snaps={roiSnaps}
@@ -685,7 +702,7 @@ export default function MoodsDetailView({ data, activeTab }) {
           <p><strong className="text-ink">Activation:</strong> Same reconstruction as Mancer / Yard. The vault emits no Deactivated event — a sale clears the position. Expression freeze (stake ≥ {MOODS_FREEZE_THRESHOLD.toLocaleString()} $STOKED) is separate from vault tiers.</p>
           <p><strong className="text-ink">Payback:</strong> Entry cost ÷ annualized trailing yield, repriced at the last sync.</p>
           <p><strong className="text-ink">Burn:</strong> Days before hourly snapshots are reconstructed from token burns to dead/zero, scaled to the first trusted supply read.</p>
-          <p><strong className="text-ink">Ownership:</strong> Circulating NFTs are collection size minus AMM vault inventory. Wallets per 100 NFTs is unique NFT wallets (vault and burn addresses excluded) divided by that circulating number, times 100.</p>
+          <p><strong className="text-ink">Ownership:</strong> Circulating NFTs are collection size minus AMM vault inventory. Wallets per 100 NFTs is unique NFT wallets (vault and burn addresses excluded) divided by that circulating number, times 100. When the wallet index has not folded this collection, NFT holders are the unique ownerOf set and token holders are a Transfer fold with a one-token floor. Frozen and Stone are the metadata State counts.</p>
       </MethodologyCard>
 
     </div>

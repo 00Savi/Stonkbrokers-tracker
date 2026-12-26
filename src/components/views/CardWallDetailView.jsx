@@ -181,11 +181,18 @@ export default function CardWallDetailView({ data, activeTab }) {
   const activeMachine = machineNames.includes(dropMachine) ? dropMachine : '';
   const drops = dropsForMachine(gacha?.drops, liveDrops, machinePulls, activeMachine);
   const pullsByMachine = new Map();
+  const pullsByLabel = new Map();
   for (const pull of machinePulls || []) {
-    if (!pull?.machineHash) continue;
-    const list = pullsByMachine.get(pull.machineHash);
-    if (list) list.push(pull);
-    else pullsByMachine.set(pull.machineHash, [pull]);
+    if (pull?.machineHash) {
+      const list = pullsByMachine.get(pull.machineHash);
+      if (list) list.push(pull);
+      else pullsByMachine.set(pull.machineHash, [pull]);
+    }
+    if (pull?.machine && pull.machine !== 'Alley machine') {
+      const list = pullsByLabel.get(pull.machine);
+      if (list) list.push(pull);
+      else pullsByLabel.set(pull.machine, [pull]);
+    }
   }
   const railLine = (rails) => {
     if (!rails) return '';
@@ -571,9 +578,12 @@ export default function CardWallDetailView({ data, activeTab }) {
                     <tbody>
                       {alleyMachines.map((m) => {
                         const open = openMachine === m.id;
-                        const seen = new Set((pullsByMachine.get(m.id) || []).map((pull) => pull.id));
+                        const hashed = pullsByMachine.get(m.id) || [];
+                        const seen = new Set(hashed.map((pull) => pull.id));
+                        const labeled = (pullsByLabel.get(m.label) || []).filter((pull) => !seen.has(pull.id));
+                        for (const pull of labeled) seen.add(pull.id);
                         const extra = freshMachines.filter((drop) => drop.machine === m.label && !seen.has(drop.id));
-                        const rows = open ? sortPulls([...(pullsByMachine.get(m.id) || []), ...extra], pullSort) : [];
+                        const rows = open ? sortPulls([...hashed, ...labeled, ...extra], pullSort) : [];
                         return (
                           <React.Fragment key={m.id}>
                             <tr
